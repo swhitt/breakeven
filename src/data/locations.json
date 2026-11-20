@@ -3,2711 +3,2727 @@
     "id": "united-states",
     "metro": "United States",
     "state": "US",
-    "homeValue": 366157,
-    "rent": 2266,
-    "appreciation5yr": 0.0366
+    "homeValue": 364288,
+    "rent": 2243,
+    "appreciation5yr": 0.0353
   },
   {
     "id": "new-york-ny",
     "metro": "New York, NY",
     "state": "NY",
-    "homeValue": 730949,
-    "rent": 3464,
-    "appreciation5yr": 0.0501
+    "homeValue": 730098,
+    "rent": 3490,
+    "appreciation5yr": 0.0496
   },
   {
     "id": "los-angeles-ca",
     "metro": "Los Angeles, CA",
     "state": "CA",
-    "homeValue": 950020,
-    "rent": 4420,
-    "appreciation5yr": 0.0358
+    "homeValue": 948751,
+    "rent": 4417,
+    "appreciation5yr": 0.0343
   },
   {
     "id": "chicago-il",
     "metro": "Chicago, IL",
     "state": "IL",
-    "homeValue": 355650,
-    "rent": 2536,
-    "appreciation5yr": 0.0504
+    "homeValue": 355724,
+    "rent": 2509,
+    "appreciation5yr": 0.0512
   },
   {
     "id": "dallas-tx",
     "metro": "Dallas, TX",
     "state": "TX",
-    "homeValue": 358242,
-    "rent": 2345,
-    "appreciation5yr": 0.0207
+    "homeValue": 355153,
+    "rent": 2325,
+    "appreciation5yr": 0.0184
   },
   {
     "id": "houston-tx",
     "metro": "Houston, TX",
     "state": "TX",
-    "homeValue": 302832,
-    "rent": 2220,
-    "appreciation5yr": 0.0218
+    "homeValue": 300544,
+    "rent": 2188,
+    "appreciation5yr": 0.0197
   },
   {
     "id": "washington-dc",
     "metro": "Washington, DC",
     "state": "VA",
-    "homeValue": 569857,
-    "rent": 3211,
-    "appreciation5yr": 0.0246
+    "homeValue": 568080,
+    "rent": 3159,
+    "appreciation5yr": 0.0245
   },
   {
     "id": "philadelphia-pa",
     "metro": "Philadelphia, PA",
     "state": "PA",
-    "homeValue": 386048,
-    "rent": 2292,
-    "appreciation5yr": 0.0506
+    "homeValue": 384753,
+    "rent": 2260,
+    "appreciation5yr": 0.0509
   },
   {
     "id": "miami-fl",
     "metro": "Miami, FL",
     "state": "FL",
-    "homeValue": 476815,
-    "rent": 3433,
-    "appreciation5yr": 0.0523
+    "homeValue": 478673,
+    "rent": 3407,
+    "appreciation5yr": 0.0505
   },
   {
     "id": "atlanta-ga",
     "metro": "Atlanta, GA",
     "state": "GA",
-    "homeValue": 375898,
-    "rent": 2275,
-    "appreciation5yr": 0.033
+    "homeValue": 372927,
+    "rent": 2247,
+    "appreciation5yr": 0.0298
   },
   {
     "id": "boston-ma",
     "metro": "Boston, MA",
     "state": "MA",
-    "homeValue": 725639,
-    "rent": 3500,
-    "appreciation5yr": 0.0436
+    "homeValue": 724414,
+    "rent": 3498,
+    "appreciation5yr": 0.044
   },
   {
     "id": "phoenix-az",
     "metro": "Phoenix, AZ",
     "state": "AZ",
-    "homeValue": 441097,
-    "rent": 2302,
-    "appreciation5yr": 0.0111
+    "homeValue": 438867,
+    "rent": 2290,
+    "appreciation5yr": 0.0073
   },
   {
     "id": "san-francisco-ca",
     "metro": "San Francisco, CA",
     "state": "CA",
-    "homeValue": 1120379,
-    "rent": 4222,
-    "appreciation5yr": 0.0054
+    "homeValue": 1125840,
+    "rent": 4190,
+    "appreciation5yr": 0.0062
   },
   {
     "id": "riverside-ca",
     "metro": "Riverside, CA",
     "state": "CA",
-    "homeValue": 580321,
-    "rent": 3147,
-    "appreciation5yr": 0.0314
+    "homeValue": 579656,
+    "rent": 3121,
+    "appreciation5yr": 0.0291
   },
   {
     "id": "detroit-mi",
     "metro": "Detroit, MI",
     "state": "MI",
-    "homeValue": 264316,
-    "rent": 1673,
-    "appreciation5yr": 0.0405
+    "homeValue": 261543,
+    "rent": 1645,
+    "appreciation5yr": 0.0409
   },
   {
     "id": "seattle-wa",
     "metro": "Seattle, WA",
     "state": "WA",
-    "homeValue": 720147,
-    "rent": 3435,
-    "appreciation5yr": 0.0189
+    "homeValue": 712034,
+    "rent": 3349,
+    "appreciation5yr": 0.018
   },
   {
     "id": "minneapolis-mn",
     "metro": "Minneapolis, MN",
     "state": "MN",
-    "homeValue": 387807,
-    "rent": 2443,
-    "appreciation5yr": 0.0206
+    "homeValue": 383170,
+    "rent": 2465,
+    "appreciation5yr": 0.0211
   },
   {
     "id": "san-diego-ca",
     "metro": "San Diego, CA",
     "state": "CA",
-    "homeValue": 926961,
-    "rent": 4121,
-    "appreciation5yr": 0.04
+    "homeValue": 926859,
+    "rent": 4135,
+    "appreciation5yr": 0.0395
   },
   {
     "id": "tampa-fl",
     "metro": "Tampa, FL",
     "state": "FL",
-    "homeValue": 356843,
-    "rent": 2390,
-    "appreciation5yr": 0.0298
+    "homeValue": 356170,
+    "rent": 2359,
+    "appreciation5yr": 0.0268
   },
   {
     "id": "denver-co",
     "metro": "Denver, CO",
     "state": "CO",
-    "homeValue": 555487,
-    "rent": 2930,
-    "appreciation5yr": 0.0081
+    "homeValue": 551484,
+    "rent": 2875,
+    "appreciation5yr": 0.007
   },
   {
     "id": "baltimore-md",
     "metro": "Baltimore, MD",
     "state": "MD",
-    "homeValue": 396959,
-    "rent": 2504,
-    "appreciation5yr": 0.0288
+    "homeValue": 395589,
+    "rent": 2463,
+    "appreciation5yr": 0.0285
   },
   {
     "id": "st-louis-mo",
     "metro": "St. Louis, MO",
     "state": "MO",
-    "homeValue": 273164,
-    "rent": 1689,
-    "appreciation5yr": 0.0456
+    "homeValue": 272313,
+    "rent": 1666,
+    "appreciation5yr": 0.046
   },
   {
     "id": "orlando-fl",
     "metro": "Orlando, FL",
     "state": "FL",
-    "homeValue": 383302,
-    "rent": 2434,
-    "appreciation5yr": 0.0373
+    "homeValue": 381458,
+    "rent": 2423,
+    "appreciation5yr": 0.0345
   },
   {
     "id": "charlotte-nc",
     "metro": "Charlotte, NC",
     "state": "NC",
-    "homeValue": 381392,
-    "rent": 2189,
-    "appreciation5yr": 0.0379
+    "homeValue": 378467,
+    "rent": 2164,
+    "appreciation5yr": 0.0346
   },
   {
     "id": "san-antonio-tx",
     "metro": "San Antonio, TX",
     "state": "TX",
-    "homeValue": 273806,
-    "rent": 1820,
-    "appreciation5yr": 0.0083
+    "homeValue": 272475,
+    "rent": 1813,
+    "appreciation5yr": 0.006
   },
   {
     "id": "portland-or",
     "metro": "Portland, OR",
     "state": "OR",
-    "homeValue": 539403,
-    "rent": 2694,
-    "appreciation5yr": 0.0111
+    "homeValue": 534997,
+    "rent": 2663,
+    "appreciation5yr": 0.0099
   },
   {
     "id": "sacramento-ca",
     "metro": "Sacramento, CA",
     "state": "CA",
-    "homeValue": 572813,
-    "rent": 2809,
-    "appreciation5yr": 0.0074
+    "homeValue": 570890,
+    "rent": 2788,
+    "appreciation5yr": 0.0065
   },
   {
     "id": "pittsburgh-pa",
     "metro": "Pittsburgh, PA",
     "state": "PA",
-    "homeValue": 228201,
-    "rent": 1659,
-    "appreciation5yr": 0.0233
+    "homeValue": 225658,
+    "rent": 1649,
+    "appreciation5yr": 0.0247
   },
   {
     "id": "cincinnati-oh",
     "metro": "Cincinnati, OH",
     "state": "OH",
-    "homeValue": 305940,
-    "rent": 2046,
-    "appreciation5yr": 0.0479
+    "homeValue": 304027,
+    "rent": 2105,
+    "appreciation5yr": 0.0478
   },
   {
     "id": "austin-tx",
     "metro": "Austin, TX",
     "state": "TX",
-    "homeValue": 414273,
-    "rent": 2285,
-    "appreciation5yr": -0.0302
+    "homeValue": 409032,
+    "rent": 2260,
+    "appreciation5yr": -0.0312
   },
   {
     "id": "las-vegas-nv",
     "metro": "Las Vegas, NV",
     "state": "NV",
-    "homeValue": 422654,
-    "rent": 2246,
-    "appreciation5yr": 0.0277
+    "homeValue": 419365,
+    "rent": 2221,
+    "appreciation5yr": 0.0242
   },
   {
     "id": "kansas-city-mo",
     "metro": "Kansas City, MO",
     "state": "MO",
-    "homeValue": 324887,
-    "rent": 1792,
-    "appreciation5yr": 0.0475
+    "homeValue": 323161,
+    "rent": 1747,
+    "appreciation5yr": 0.0481
   },
   {
     "id": "columbus-oh",
     "metro": "Columbus, OH",
     "state": "OH",
-    "homeValue": 326910,
-    "rent": 2108,
-    "appreciation5yr": 0.0456
+    "homeValue": 325824,
+    "rent": 2084,
+    "appreciation5yr": 0.0461
   },
   {
     "id": "indianapolis-in",
     "metro": "Indianapolis, IN",
     "state": "IN",
-    "homeValue": 291634,
-    "rent": 1901,
-    "appreciation5yr": 0.0416
+    "homeValue": 290340,
+    "rent": 1883,
+    "appreciation5yr": 0.0402
   },
   {
     "id": "cleveland-oh",
     "metro": "Cleveland, OH",
     "state": "OH",
-    "homeValue": 250001,
-    "rent": 1742,
-    "appreciation5yr": 0.0578
+    "homeValue": 249000,
+    "rent": 1706,
+    "appreciation5yr": 0.059
   },
   {
     "id": "san-jose-ca",
     "metro": "San Jose, CA",
     "state": "CA",
-    "homeValue": 1523615,
-    "rent": 4785,
-    "appreciation5yr": 0.0309
+    "homeValue": 1529479,
+    "rent": 4764,
+    "appreciation5yr": 0.0298
   },
   {
     "id": "nashville-tn",
     "metro": "Nashville, TN",
     "state": "TN",
-    "homeValue": 448896,
-    "rent": 2362,
-    "appreciation5yr": 0.0353
+    "homeValue": 446521,
+    "rent": 2328,
+    "appreciation5yr": 0.0324
   },
   {
     "id": "virginia-beach-va",
     "metro": "Virginia Beach, VA",
     "state": "VA",
-    "homeValue": 371181,
-    "rent": 2305,
+    "homeValue": 370682,
+    "rent": 2301,
     "appreciation5yr": 0.0467
   },
   {
     "id": "providence-ri",
     "metro": "Providence, RI",
     "state": "RI",
-    "homeValue": 522248,
-    "rent": 3044,
-    "appreciation5yr": 0.0581
+    "homeValue": 519666,
+    "rent": 3012,
+    "appreciation5yr": 0.0589
   },
   {
     "id": "jacksonville-fl",
     "metro": "Jacksonville, FL",
     "state": "FL",
-    "homeValue": 350574,
-    "rent": 2074,
-    "appreciation5yr": 0.0316
+    "homeValue": 349151,
+    "rent": 2039,
+    "appreciation5yr": 0.029
   },
   {
     "id": "milwaukee-wi",
     "metro": "Milwaukee, WI",
     "state": "WI",
-    "homeValue": 384496,
-    "rent": 1824,
-    "appreciation5yr": 0.0561
+    "homeValue": 382089,
+    "rent": 1792,
+    "appreciation5yr": 0.0576
   },
   {
     "id": "oklahoma-city-ok",
     "metro": "Oklahoma City, OK",
     "state": "OK",
-    "homeValue": 243069,
-    "rent": 1560,
-    "appreciation5yr": 0.0433
+    "homeValue": 242135,
+    "rent": 1552,
+    "appreciation5yr": 0.0421
   },
   {
     "id": "raleigh-nc",
     "metro": "Raleigh, NC",
     "state": "NC",
-    "homeValue": 428267,
-    "rent": 2114,
-    "appreciation5yr": 0.0304
+    "homeValue": 425747,
+    "rent": 2109,
+    "appreciation5yr": 0.0258
   },
   {
     "id": "memphis-tn",
     "metro": "Memphis, TN",
     "state": "TN",
-    "homeValue": 242102,
-    "rent": 1598,
-    "appreciation5yr": 0.0293
+    "homeValue": 241757,
+    "rent": 1594,
+    "appreciation5yr": 0.0272
   },
   {
     "id": "richmond-va",
     "metro": "Richmond, VA",
     "state": "VA",
-    "homeValue": 392106,
-    "rent": 2241,
-    "appreciation5yr": 0.0491
+    "homeValue": 390169,
+    "rent": 2224,
+    "appreciation5yr": 0.0492
   },
   {
     "id": "louisville-ky",
     "metro": "Louisville, KY",
     "state": "KY",
-    "homeValue": 278562,
-    "rent": 1701,
-    "appreciation5yr": 0.041
+    "homeValue": 276651,
+    "rent": 1665,
+    "appreciation5yr": 0.0406
   },
   {
     "id": "new-orleans-la",
     "metro": "New Orleans, LA",
     "state": "LA",
-    "homeValue": 257067,
-    "rent": 1861,
-    "appreciation5yr": -0.0146
+    "homeValue": 254566,
+    "rent": 1838,
+    "appreciation5yr": -0.0162
   },
   {
     "id": "salt-lake-city-ut",
     "metro": "Salt Lake City, UT",
     "state": "UT",
-    "homeValue": 558850,
-    "rent": 2507,
-    "appreciation5yr": 0.0235
+    "homeValue": 553784,
+    "rent": 2452,
+    "appreciation5yr": 0.0219
   },
   {
     "id": "hartford-ct",
     "metro": "Hartford, CT",
     "state": "CT",
-    "homeValue": 398703,
-    "rent": 2594,
-    "appreciation5yr": 0.0764
+    "homeValue": 397327,
+    "rent": 2514,
+    "appreciation5yr": 0.0776
   },
   {
     "id": "buffalo-ny",
     "metro": "Buffalo, NY",
     "state": "NY",
-    "homeValue": 287359,
-    "rent": 1913,
-    "appreciation5yr": 0.057
+    "homeValue": 284125,
+    "rent": 1921,
+    "appreciation5yr": 0.0577
   },
   {
     "id": "birmingham-al",
     "metro": "Birmingham, AL",
     "state": "AL",
-    "homeValue": 260710,
-    "rent": 1569,
-    "appreciation5yr": 0.0304
+    "homeValue": 259344,
+    "rent": 1563,
+    "appreciation5yr": 0.0294
   },
   {
     "id": "rochester-ny",
     "metro": "Rochester, NY",
     "state": "NY",
-    "homeValue": 281279,
-    "rent": 2134,
-    "appreciation5yr": 0.0703
+    "homeValue": 279209,
+    "rent": 2090,
+    "appreciation5yr": 0.0718
   },
   {
     "id": "grand-rapids-mi",
     "metro": "Grand Rapids, MI",
     "state": "MI",
-    "homeValue": 355636,
-    "rent": 2159,
-    "appreciation5yr": 0.0534
+    "homeValue": 351943,
+    "rent": 2259,
+    "appreciation5yr": 0.0538
   },
   {
     "id": "tucson-az",
     "metro": "Tucson, AZ",
     "state": "AZ",
-    "homeValue": 335747,
-    "rent": 1887,
-    "appreciation5yr": 0.0184
+    "homeValue": 334531,
+    "rent": 1878,
+    "appreciation5yr": 0.0151
   },
   {
     "id": "urban-honolulu-hi",
     "metro": "Urban Honolulu, HI",
     "state": "HI",
-    "homeValue": 855973,
-    "rent": 3535,
-    "appreciation5yr": 0.0227
+    "homeValue": 860014,
+    "rent": 3487,
+    "appreciation5yr": 0.0223
   },
   {
     "id": "tulsa-ok",
     "metro": "Tulsa, OK",
     "state": "OK",
-    "homeValue": 251771,
-    "rent": 1614,
-    "appreciation5yr": 0.0495
+    "homeValue": 250539,
+    "rent": 1594,
+    "appreciation5yr": 0.0474
   },
   {
     "id": "fresno-ca",
     "metro": "Fresno, CA",
     "state": "CA",
-    "homeValue": 404052,
+    "homeValue": 404281,
     "rent": 2406,
-    "appreciation5yr": 0.0329
+    "appreciation5yr": 0.0312
   },
   {
     "id": "worcester-ma",
     "metro": "Worcester, MA",
     "state": "MA",
-    "homeValue": 476551,
-    "rent": 2800,
-    "appreciation5yr": 0.054
+    "homeValue": 472955,
+    "rent": 2785,
+    "appreciation5yr": 0.0549
   },
   {
     "id": "omaha-ne",
     "metro": "Omaha, NE",
     "state": "NE",
-    "homeValue": 306318,
-    "rent": 1996,
-    "appreciation5yr": 0.0449
+    "homeValue": 304421,
+    "rent": 1967,
+    "appreciation5yr": 0.0461
   },
   {
     "id": "bridgeport-ct",
     "metro": "Bridgeport, CT",
     "state": "CT",
-    "homeValue": 687644,
-    "rent": 4504,
-    "appreciation5yr": 0.0662
+    "homeValue": 684787,
+    "rent": 4268,
+    "appreciation5yr": 0.0672
   },
   {
     "id": "greenville-sc",
     "metro": "Greenville, SC",
     "state": "SC",
-    "homeValue": 312032,
-    "rent": 1860,
-    "appreciation5yr": 0.0489
+    "homeValue": 310419,
+    "rent": 1834,
+    "appreciation5yr": 0.0471
   },
   {
     "id": "albuquerque-nm",
     "metro": "Albuquerque, NM",
     "state": "NM",
-    "homeValue": 348674,
-    "rent": 2181,
-    "appreciation5yr": 0.0509
+    "homeValue": 345829,
+    "rent": 2176,
+    "appreciation5yr": 0.0498
   },
   {
     "id": "bakersfield-ca",
     "metro": "Bakersfield, CA",
     "state": "CA",
-    "homeValue": 360210,
-    "rent": 2263,
-    "appreciation5yr": 0.0409
+    "homeValue": 360168,
+    "rent": 2246,
+    "appreciation5yr": 0.0388
   },
   {
     "id": "albany-ny",
     "metro": "Albany, NY",
     "state": "NY",
-    "homeValue": 373057,
-    "rent": 2389,
-    "appreciation5yr": 0.0568
+    "homeValue": 369947,
+    "rent": 2382,
+    "appreciation5yr": 0.0564
   },
   {
     "id": "knoxville-tn",
     "metro": "Knoxville, TN",
     "state": "TN",
-    "homeValue": 363018,
-    "rent": 2055,
-    "appreciation5yr": 0.0688
+    "homeValue": 361500,
+    "rent": 2018,
+    "appreciation5yr": 0.0671
   },
   {
     "id": "baton-rouge-la",
     "metro": "Baton Rouge, LA",
     "state": "LA",
-    "homeValue": 246247,
-    "rent": 1796,
-    "appreciation5yr": 0.0273
+    "homeValue": 245537,
+    "rent": 1767,
+    "appreciation5yr": 0.0264
   },
   {
     "id": "mcallen-tx",
     "metro": "McAllen, TX",
     "state": "TX",
-    "homeValue": 188971,
-    "rent": 1756,
-    "appreciation5yr": 0.0512
+    "homeValue": 187883,
+    "rent": 1761,
+    "appreciation5yr": 0.0506
   },
   {
     "id": "new-haven-ct",
     "metro": "New Haven, CT",
     "state": "CT",
-    "homeValue": 406204,
-    "rent": 2935,
-    "appreciation5yr": 0.0718
+    "homeValue": 403040,
+    "rent": 2847,
+    "appreciation5yr": 0.0729
   },
   {
     "id": "el-paso-tx",
     "metro": "El Paso, TX",
     "state": "TX",
-    "homeValue": 233011,
-    "rent": 1767,
-    "appreciation5yr": 0.0573
+    "homeValue": 233261,
+    "rent": 1740,
+    "appreciation5yr": 0.0567
   },
   {
     "id": "allentown-pa",
     "metro": "Allentown, PA",
     "state": "PA",
-    "homeValue": 363366,
-    "rent": 2243,
-    "appreciation5yr": 0.0581
+    "homeValue": 362646,
+    "rent": 2221,
+    "appreciation5yr": 0.0583
   },
   {
     "id": "oxnard-ca",
     "metro": "Oxnard, CA",
     "state": "CA",
-    "homeValue": 869803,
-    "rent": 4070,
-    "appreciation5yr": 0.029
+    "homeValue": 870323,
+    "rent": 4038,
+    "appreciation5yr": 0.0283
   },
   {
     "id": "columbia-sc",
     "metro": "Columbia, SC",
     "state": "SC",
-    "homeValue": 252979,
+    "homeValue": 252399,
     "rent": 1818,
-    "appreciation5yr": 0.049
+    "appreciation5yr": 0.0478
   },
   {
     "id": "north-port-fl",
     "metro": "North Port, FL",
     "state": "FL",
-    "homeValue": 403540,
-    "rent": 2536,
-    "appreciation5yr": 0.0184
+    "homeValue": 405608,
+    "rent": 2527,
+    "appreciation5yr": 0.015
   },
   {
     "id": "charleston-sc",
     "metro": "Charleston, SC",
     "state": "SC",
-    "homeValue": 437474,
-    "rent": 2575,
-    "appreciation5yr": 0.048
+    "homeValue": 431619,
+    "rent": 2558,
+    "appreciation5yr": 0.0458
   },
   {
     "id": "greensboro-nc",
     "metro": "Greensboro, NC",
     "state": "NC",
-    "homeValue": 260556,
-    "rent": 1787,
-    "appreciation5yr": 0.0427
+    "homeValue": 258925,
+    "rent": 1776,
+    "appreciation5yr": 0.0424
   },
   {
     "id": "stockton-ca",
     "metro": "Stockton, CA",
     "state": "CA",
-    "homeValue": 519775,
-    "rent": 2846,
-    "appreciation5yr": 0.0035
+    "homeValue": 518420,
+    "rent": 2839,
+    "appreciation5yr": 0.0026
   },
   {
     "id": "cape-coral-fl",
     "metro": "Cape Coral, FL",
     "state": "FL",
-    "homeValue": 334479,
-    "rent": 2145,
-    "appreciation5yr": 0.0115
+    "homeValue": 335946,
+    "rent": 2108,
+    "appreciation5yr": 0.0071
   },
   {
     "id": "boise-city-id",
     "metro": "Boise City, ID",
     "state": "ID",
-    "homeValue": 491851,
-    "rent": 2336,
-    "appreciation5yr": -0.0006
+    "homeValue": 489910,
+    "rent": 2331,
+    "appreciation5yr": -0.0003
   },
   {
     "id": "colorado-springs-co",
     "metro": "Colorado Springs, CO",
     "state": "CO",
-    "homeValue": 446711,
-    "rent": 2326,
-    "appreciation5yr": 0.0076
+    "homeValue": 442057,
+    "rent": 2303,
+    "appreciation5yr": 0.0057
   },
   {
     "id": "little-rock-ar",
     "metro": "Little Rock, AR",
     "state": "AR",
-    "homeValue": 230108,
-    "rent": 1426,
-    "appreciation5yr": 0.0378
+    "homeValue": 227541,
+    "rent": 1409,
+    "appreciation5yr": 0.0367
   },
   {
     "id": "lakeland-fl",
     "metro": "Lakeland, FL",
     "state": "FL",
-    "homeValue": 295502,
-    "rent": 2071,
-    "appreciation5yr": 0.0297
+    "homeValue": 293954,
+    "rent": 2047,
+    "appreciation5yr": 0.0262
   },
   {
     "id": "akron-oh",
     "metro": "Akron, OH",
     "state": "OH",
-    "homeValue": 240089,
-    "rent": 1457,
-    "appreciation5yr": 0.0546
+    "homeValue": 237909,
+    "rent": 1451,
+    "appreciation5yr": 0.0555
   },
   {
     "id": "des-moines-ia",
     "metro": "Des Moines, IA",
     "state": "IA",
-    "homeValue": 292513,
-    "rent": 1751,
-    "appreciation5yr": 0.0358
+    "homeValue": 289557,
+    "rent": 1758,
+    "appreciation5yr": 0.0351
   },
   {
     "id": "springfield-ma",
     "metro": "Springfield, MA",
     "state": "MA",
-    "homeValue": 372394,
-    "rent": 2704,
-    "appreciation5yr": 0.0521
+    "homeValue": 370601,
+    "rent": 2922,
+    "appreciation5yr": 0.0527
   },
   {
     "id": "ogden-ut",
     "metro": "Ogden, UT",
     "state": "UT",
-    "homeValue": 508920,
-    "rent": 2285,
-    "appreciation5yr": 0.0281
+    "homeValue": 504792,
+    "rent": 2323,
+    "appreciation5yr": 0.0258
   },
   {
     "id": "madison-wi",
     "metro": "Madison, WI",
     "state": "WI",
-    "homeValue": 445747,
-    "rent": 2804,
-    "appreciation5yr": 0.0519
+    "homeValue": 439816,
+    "rent": 2780,
+    "appreciation5yr": 0.0529
   },
   {
     "id": "winston-nc",
     "metro": "Winston, NC",
     "state": "NC",
-    "homeValue": 277512,
-    "rent": 1809,
-    "appreciation5yr": 0.0485
+    "homeValue": 275635,
+    "rent": 1797,
+    "appreciation5yr": 0.0486
   },
   {
     "id": "deltona-fl",
     "metro": "Deltona, FL",
     "state": "FL",
-    "homeValue": 330886,
-    "rent": 2135,
-    "appreciation5yr": 0.0256
+    "homeValue": 329949,
+    "rent": 2130,
+    "appreciation5yr": 0.0231
   },
   {
     "id": "syracuse-ny",
     "metro": "Syracuse, NY",
     "state": "NY",
-    "homeValue": 268949,
-    "rent": 2219,
-    "appreciation5yr": 0.0819
+    "homeValue": 266568,
+    "rent": 2168,
+    "appreciation5yr": 0.0833
   },
   {
     "id": "provo-ut",
     "metro": "Provo, UT",
     "state": "UT",
-    "homeValue": 538775,
-    "rent": 2279,
-    "appreciation5yr": 0.0209
+    "homeValue": 532730,
+    "rent": 2305,
+    "appreciation5yr": 0.019
   },
   {
     "id": "toledo-oh",
     "metro": "Toledo, OH",
     "state": "OH",
-    "homeValue": 202056,
-    "rent": 1348,
-    "appreciation5yr": 0.0502
+    "homeValue": 201281,
+    "rent": 1313,
+    "appreciation5yr": 0.0514
   },
   {
     "id": "wichita-ks",
     "metro": "Wichita, KS",
     "state": "KS",
-    "homeValue": 222219,
-    "rent": 1398,
-    "appreciation5yr": 0.0539
+    "homeValue": 219970,
+    "rent": 1402,
+    "appreciation5yr": 0.0528
   },
   {
     "id": "durham-nc",
     "metro": "Durham, NC",
     "state": "NC",
-    "homeValue": 401581,
-    "rent": 2123,
-    "appreciation5yr": 0.0356
+    "homeValue": 397586,
+    "rent": 2160,
+    "appreciation5yr": 0.0322
   },
   {
     "id": "augusta-ga",
     "metro": "Augusta, GA",
     "state": "GA",
-    "homeValue": 250497,
-    "rent": 1644,
-    "appreciation5yr": 0.0442
+    "homeValue": 247989,
+    "rent": 1637,
+    "appreciation5yr": 0.043
   },
   {
     "id": "palm-bay-fl",
     "metro": "Palm Bay, FL",
     "state": "FL",
-    "homeValue": 342339,
-    "rent": 2232,
-    "appreciation5yr": 0.0296
+    "homeValue": 342383,
+    "rent": 2204,
+    "appreciation5yr": 0.0274
   },
   {
     "id": "jackson-ms",
     "metro": "Jackson, MS",
     "state": "MS",
-    "homeValue": 212335,
-    "rent": 1574,
-    "appreciation5yr": 0.0353
+    "homeValue": 208952,
+    "rent": 1530,
+    "appreciation5yr": 0.0336
   },
   {
     "id": "harrisburg-pa",
     "metro": "Harrisburg, PA",
     "state": "PA",
-    "homeValue": 306578,
-    "rent": 1848,
-    "appreciation5yr": 0.0558
+    "homeValue": 306278,
+    "rent": 1859,
+    "appreciation5yr": 0.0561
   },
   {
     "id": "spokane-wa",
     "metro": "Spokane, WA",
     "state": "WA",
-    "homeValue": 415045,
-    "rent": 2222,
-    "appreciation5yr": 0.017
+    "homeValue": 409256,
+    "rent": 2216,
+    "appreciation5yr": 0.0162
   },
   {
     "id": "scranton-pa",
     "metro": "Scranton, PA",
     "state": "PA",
-    "homeValue": 233948,
-    "rent": 1614,
-    "appreciation5yr": 0.0527
+    "homeValue": 232898,
+    "rent": 1608,
+    "appreciation5yr": 0.0524
   },
   {
     "id": "chattanooga-tn",
     "metro": "Chattanooga, TN",
     "state": "TN",
-    "homeValue": 318922,
-    "rent": 1872,
-    "appreciation5yr": 0.0416
+    "homeValue": 317452,
+    "rent": 1875,
+    "appreciation5yr": 0.0398
   },
   {
     "id": "modesto-ca",
     "metro": "Modesto, CA",
     "state": "CA",
-    "homeValue": 461114,
-    "rent": 2429,
-    "appreciation5yr": 0.0203
+    "homeValue": 461613,
+    "rent": 2435,
+    "appreciation5yr": 0.0196
   },
   {
     "id": "lancaster-pa",
     "metro": "Lancaster, PA",
     "state": "PA",
-    "homeValue": 386393,
-    "rent": 1874,
-    "appreciation5yr": 0.0614
+    "homeValue": 384397,
+    "rent": 1865,
+    "appreciation5yr": 0.0617
   },
   {
     "id": "portland-me",
     "metro": "Portland, ME",
     "state": "ME",
-    "homeValue": 536605,
-    "rent": 2764,
-    "appreciation5yr": 0.0489
+    "homeValue": 529928,
+    "rent": 2810,
+    "appreciation5yr": 0.049
   },
   {
     "id": "youngstown-oh",
     "metro": "Youngstown, OH",
     "state": "OH",
-    "homeValue": 175230,
-    "rent": 1269,
-    "appreciation5yr": 0.0634
+    "homeValue": 171747,
+    "rent": 1282,
+    "appreciation5yr": 0.0631
   },
   {
     "id": "lansing-mi",
     "metro": "Lansing, MI",
     "state": "MI",
-    "homeValue": 246267,
-    "rent": 1806,
-    "appreciation5yr": 0.0495
+    "homeValue": 243700,
+    "rent": 1912,
+    "appreciation5yr": 0.0508
   },
   {
     "id": "fayetteville-ar",
     "metro": "Fayetteville, AR",
     "state": "AR",
-    "homeValue": 364497,
-    "rent": 1797,
-    "appreciation5yr": 0.0608
+    "homeValue": 362029,
+    "rent": 1775,
+    "appreciation5yr": 0.0575
   },
   {
     "id": "fayetteville-nc",
     "metro": "Fayetteville, NC",
     "state": "NC",
-    "homeValue": 253782,
-    "rent": 1707,
-    "appreciation5yr": 0.0596
+    "homeValue": 252660,
+    "rent": 1660,
+    "appreciation5yr": 0.0592
   },
   {
     "id": "lexington-ky",
     "metro": "Lexington, KY",
     "state": "KY",
-    "homeValue": 324999,
-    "rent": 1979,
-    "appreciation5yr": 0.0586
+    "homeValue": 323319,
+    "rent": 1971,
+    "appreciation5yr": 0.0583
   },
   {
     "id": "pensacola-fl",
     "metro": "Pensacola, FL",
     "state": "FL",
-    "homeValue": 308972,
-    "rent": 1958,
-    "appreciation5yr": 0.0336
+    "homeValue": 305853,
+    "rent": 1933,
+    "appreciation5yr": 0.0317
   },
   {
     "id": "santa-rosa-ca",
     "metro": "Santa Rosa, CA",
     "state": "CA",
-    "homeValue": 782966,
-    "rent": 3336,
-    "appreciation5yr": 0.0087
+    "homeValue": 780675,
+    "rent": 3342,
+    "appreciation5yr": 0.0097
   },
   {
     "id": "reno-nv",
     "metro": "Reno, NV",
     "state": "NV",
-    "homeValue": 569662,
-    "rent": 2662,
-    "appreciation5yr": 0.0196
+    "homeValue": 569490,
+    "rent": 2676,
+    "appreciation5yr": 0.0183
   },
   {
     "id": "huntsville-al",
     "metro": "Huntsville, AL",
     "state": "AL",
-    "homeValue": 313528,
-    "rent": 1759,
-    "appreciation5yr": 0.0271
+    "homeValue": 312822,
+    "rent": 1750,
+    "appreciation5yr": 0.0254
   },
   {
     "id": "port-st-lucie-fl",
     "metro": "Port St. Lucie, FL",
     "state": "FL",
-    "homeValue": 381493,
-    "rent": 2627,
-    "appreciation5yr": 0.0359
+    "homeValue": 381990,
+    "rent": 2620,
+    "appreciation5yr": 0.0329
   },
   {
     "id": "lafayette-la",
     "metro": "Lafayette, LA",
     "state": "LA",
-    "homeValue": 200358,
-    "rent": 1583,
-    "appreciation5yr": 0.0042
+    "homeValue": 201280,
+    "rent": 1561,
+    "appreciation5yr": 0.0027
   },
   {
     "id": "myrtle-beach-sc",
     "metro": "Myrtle Beach, SC",
     "state": "SC",
-    "homeValue": 339738,
-    "rent": 2074,
-    "appreciation5yr": 0.0401
+    "homeValue": 338471,
+    "rent": 2065,
+    "appreciation5yr": 0.0366
   },
   {
     "id": "springfield-mo",
     "metro": "Springfield, MO",
     "state": "MO",
-    "homeValue": 270546,
-    "rent": 1479,
-    "appreciation5yr": 0.0527
+    "homeValue": 269716,
+    "rent": 1482,
+    "appreciation5yr": 0.0513
   },
   {
     "id": "visalia-ca",
     "metro": "Visalia, CA",
     "state": "CA",
-    "homeValue": 360865,
-    "rent": 2031,
-    "appreciation5yr": 0.0369
+    "homeValue": 360173,
+    "rent": 2041,
+    "appreciation5yr": 0.0352
   },
   {
     "id": "killeen-tx",
     "metro": "Killeen, TX",
     "state": "TX",
-    "homeValue": 248024,
-    "rent": 1574,
-    "appreciation5yr": 0.0236
+    "homeValue": 247100,
+    "rent": 1553,
+    "appreciation5yr": 0.0201
   },
   {
     "id": "asheville-nc",
     "metro": "Asheville, NC",
     "state": "NC",
-    "homeValue": 416031,
-    "rent": 2231,
-    "appreciation5yr": 0.0319
+    "homeValue": 412349,
+    "rent": 2227,
+    "appreciation5yr": 0.0302
   },
   {
     "id": "york-pa",
     "metro": "York, PA",
     "state": "PA",
-    "homeValue": 309136,
-    "rent": 1695,
-    "appreciation5yr": 0.0565
+    "homeValue": 308462,
+    "rent": 1660,
+    "appreciation5yr": 0.0599
   },
   {
     "id": "vallejo-ca",
     "metro": "Vallejo, CA",
     "state": "CA",
-    "homeValue": 571154,
-    "rent": 3079,
-    "appreciation5yr": 0.0027
+    "homeValue": 567745,
+    "rent": 3066,
+    "appreciation5yr": 0.0019
   },
   {
     "id": "santa-maria-ca",
     "metro": "Santa Maria, CA",
     "state": "CA",
-    "homeValue": 988948,
-    "rent": 4771,
-    "appreciation5yr": 0.0542
+    "homeValue": 1000062,
+    "rent": 4740,
+    "appreciation5yr": 0.053
   },
   {
     "id": "salinas-ca",
     "metro": "Salinas, CA",
     "state": "CA",
-    "homeValue": 841133,
-    "rent": 4303,
-    "appreciation5yr": 0.026
+    "homeValue": 846008,
+    "rent": 4208,
+    "appreciation5yr": 0.0252
   },
   {
     "id": "salem-or",
     "metro": "Salem, OR",
     "state": "OR",
-    "homeValue": 447087,
-    "rent": 2301,
-    "appreciation5yr": 0.021
+    "homeValue": 444184,
+    "rent": 2312,
+    "appreciation5yr": 0.0191
   },
   {
     "id": "mobile-al",
     "metro": "Mobile, AL",
     "state": "AL",
-    "homeValue": 194638,
-    "rent": 1514,
-    "appreciation5yr": 0.0329
+    "homeValue": 192263,
+    "rent": 1472,
+    "appreciation5yr": 0.0305
   },
   {
     "id": "reading-pa",
     "metro": "Reading, PA",
     "state": "PA",
-    "homeValue": 310920,
-    "rent": 1846,
-    "appreciation5yr": 0.0647
+    "homeValue": 313523,
+    "rent": 1812,
+    "appreciation5yr": 0.0665
   },
   {
     "id": "corpus-christi-tx",
     "metro": "Corpus Christi, TX",
     "state": "TX",
-    "homeValue": 221538,
-    "rent": 1963,
-    "appreciation5yr": 0.0083
+    "homeValue": 218023,
+    "rent": 1959,
+    "appreciation5yr": 0.0068
   },
   {
     "id": "brownsville-tx",
     "metro": "Brownsville, TX",
     "state": "TX",
-    "homeValue": 204552,
-    "rent": 1806,
-    "appreciation5yr": 0.0442
+    "homeValue": 202253,
+    "rent": 1773,
+    "appreciation5yr": 0.0417
   },
   {
     "id": "manchester-nh",
     "metro": "Manchester, NH",
     "state": "NH",
-    "homeValue": 517399,
-    "rent": 2965,
-    "appreciation5yr": 0.0617
+    "homeValue": 515135,
+    "rent": 2885,
+    "appreciation5yr": 0.0633
   },
   {
     "id": "fort-wayne-in",
     "metro": "Fort Wayne, IN",
     "state": "IN",
-    "homeValue": 257074,
-    "rent": 1550,
-    "appreciation5yr": 0.0597
+    "homeValue": 256388,
+    "rent": 1508,
+    "appreciation5yr": 0.0596
   },
   {
     "id": "gulfport-ms",
     "metro": "Gulfport, MS",
     "state": "MS",
-    "homeValue": 224165,
-    "rent": 1662,
-    "appreciation5yr": 0.0334
+    "homeValue": 221697,
+    "rent": 1645,
+    "appreciation5yr": 0.0307
   },
   {
     "id": "salisbury-md",
     "metro": "Salisbury, MD",
     "state": "DE",
-    "homeValue": 423968,
-    "rent": 2247,
-    "appreciation5yr": 0.0299
+    "homeValue": 424074,
+    "rent": 2146,
+    "appreciation5yr": 0.0277
   },
   {
     "id": "flint-mi",
     "metro": "Flint, MI",
     "state": "MI",
-    "homeValue": 195732,
-    "rent": 1028,
-    "appreciation5yr": 0.0476
+    "homeValue": 192759,
+    "rent": 1031,
+    "appreciation5yr": 0.048
   },
   {
     "id": "peoria-il",
     "metro": "Peoria, IL",
     "state": "IL",
-    "homeValue": 174845,
-    "rent": 1284,
-    "appreciation5yr": 0.0652
+    "homeValue": 171129,
+    "rent": 1307,
+    "appreciation5yr": 0.0646
   },
   {
     "id": "canton-oh",
     "metro": "Canton, OH",
     "state": "OH",
-    "homeValue": 217652,
-    "rent": 1280,
-    "appreciation5yr": 0.0602
+    "homeValue": 216635,
+    "rent": 1276,
+    "appreciation5yr": 0.0613
   },
   {
     "id": "savannah-ga",
     "metro": "Savannah, GA",
     "state": "GA",
-    "homeValue": 340186,
-    "rent": 2190,
-    "appreciation5yr": 0.0556
+    "homeValue": 337955,
+    "rent": 2166,
+    "appreciation5yr": 0.0529
   },
   {
     "id": "anchorage-ak",
     "metro": "Anchorage, AK",
     "state": "AK",
-    "homeValue": 424607,
-    "rent": 2624,
-    "appreciation5yr": 0.0394
+    "homeValue": 421715,
+    "rent": 2576,
+    "appreciation5yr": 0.0387
   },
   {
     "id": "beaumont-tx",
     "metro": "Beaumont, TX",
     "state": "TX",
-    "homeValue": 186305,
-    "rent": 1512,
-    "appreciation5yr": 0.0067
+    "homeValue": 185212,
+    "rent": 1507,
+    "appreciation5yr": 0.0061
   },
   {
     "id": "shreveport-la",
     "metro": "Shreveport, LA",
     "state": "LA",
-    "homeValue": 183475,
-    "rent": 1379,
-    "appreciation5yr": 0.0168
+    "homeValue": 181544,
+    "rent": 1329,
+    "appreciation5yr": 0.0178
   },
   {
     "id": "trenton-nj",
     "metro": "Trenton, NJ",
     "state": "NJ",
-    "homeValue": 439977,
+    "homeValue": 437359,
     "rent": 2850,
-    "appreciation5yr": 0.059
+    "appreciation5yr": 0.0574
   },
   {
     "id": "montgomery-al",
     "metro": "Montgomery, AL",
     "state": "AL",
-    "homeValue": 212437,
-    "rent": 1470,
-    "appreciation5yr": 0.0436
+    "homeValue": 211412,
+    "rent": 1442,
+    "appreciation5yr": 0.0417
   },
   {
     "id": "davenport-ia",
     "metro": "Davenport, IA",
     "state": "IL",
-    "homeValue": 194778,
-    "rent": 1476,
-    "appreciation5yr": 0.0347
+    "homeValue": 193630,
+    "rent": 1474,
+    "appreciation5yr": 0.0351
   },
   {
     "id": "tallahassee-fl",
     "metro": "Tallahassee, FL",
     "state": "FL",
-    "homeValue": 281169,
-    "rent": 1691,
-    "appreciation5yr": 0.0345
+    "homeValue": 279452,
+    "rent": 1676,
+    "appreciation5yr": 0.0331
   },
   {
     "id": "eugene-or",
     "metro": "Eugene, OR",
     "state": "OR",
-    "homeValue": 452797,
-    "rent": 2146,
-    "appreciation5yr": 0.0224
+    "homeValue": 448025,
+    "rent": 2175,
+    "appreciation5yr": 0.0215
   },
   {
     "id": "naples-fl",
     "metro": "Naples, FL",
     "state": "FL",
-    "homeValue": 552087,
-    "rent": 3621,
-    "appreciation5yr": 0.0368
+    "homeValue": 554673,
+    "rent": 4111,
+    "appreciation5yr": 0.0316
   },
   {
     "id": "ann-arbor-mi",
     "metro": "Ann Arbor, MI",
     "state": "MI",
-    "homeValue": 411985,
-    "rent": 2727,
-    "appreciation5yr": 0.0362
+    "homeValue": 407729,
+    "rent": 3211,
+    "appreciation5yr": 0.0363
   },
   {
     "id": "ocala-fl",
     "metro": "Ocala, FL",
     "state": "FL",
-    "homeValue": 267908,
-    "rent": 1782,
-    "appreciation5yr": 0.0376
+    "homeValue": 267671,
+    "rent": 1768,
+    "appreciation5yr": 0.0337
   },
   {
     "id": "hickory-nc",
     "metro": "Hickory, NC",
     "state": "NC",
-    "homeValue": 266722,
-    "rent": 1770,
-    "appreciation5yr": 0.053
+    "homeValue": 264389,
+    "rent": 1752,
+    "appreciation5yr": 0.0531
   },
   {
     "id": "huntington-wv",
     "metro": "Huntington, WV",
     "state": "OH",
-    "homeValue": 166211,
-    "rent": 1361,
-    "appreciation5yr": 0.0334
+    "homeValue": 165261,
+    "rent": 1315,
+    "appreciation5yr": 0.0338
   },
   {
     "id": "fort-collins-co",
     "metro": "Fort Collins, CO",
     "state": "CO",
-    "homeValue": 545601,
-    "rent": 2462,
-    "appreciation5yr": 0.0188
+    "homeValue": 541893,
+    "rent": 2460,
+    "appreciation5yr": 0.0174
   },
   {
     "id": "rockford-il",
     "metro": "Rockford, IL",
     "state": "IL",
-    "homeValue": 222178,
-    "rent": 1652,
-    "appreciation5yr": 0.0887
+    "homeValue": 221816,
+    "rent": 1664,
+    "appreciation5yr": 0.0891
   },
   {
     "id": "lincoln-ne",
     "metro": "Lincoln, NE",
     "state": "NE",
-    "homeValue": 300524,
-    "rent": 1830,
-    "appreciation5yr": 0.0436
+    "homeValue": 297863,
+    "rent": 1801,
+    "appreciation5yr": 0.0441
   },
   {
     "id": "gainesville-fl",
     "metro": "Gainesville, FL",
     "state": "FL",
-    "homeValue": 297876,
-    "rent": 1996,
-    "appreciation5yr": 0.0329
+    "homeValue": 296239,
+    "rent": 2098,
+    "appreciation5yr": 0.0312
   },
   {
     "id": "boulder-co",
     "metro": "Boulder, CO",
     "state": "CO",
-    "homeValue": 706763,
-    "rent": 2992,
+    "homeValue": 705620,
+    "rent": 3221,
     "appreciation5yr": 0.0108
   },
   {
     "id": "green-bay-wi",
     "metro": "Green Bay, WI",
     "state": "WI",
-    "homeValue": 346366,
-    "rent": 1571,
-    "appreciation5yr": 0.0687
+    "homeValue": 342808,
+    "rent": 1593,
+    "appreciation5yr": 0.0691
   },
   {
     "id": "columbus-ga",
     "metro": "Columbus, GA",
     "state": "GA",
-    "homeValue": 209756,
-    "rent": 1486,
-    "appreciation5yr": 0.0525
+    "homeValue": 208237,
+    "rent": 1446,
+    "appreciation5yr": 0.0522
   },
   {
     "id": "south-bend-in",
     "metro": "South Bend, IN",
     "state": "IN",
-    "homeValue": 237622,
-    "rent": 1409,
-    "appreciation5yr": 0.0644
+    "homeValue": 235805,
+    "rent": 1389,
+    "appreciation5yr": 0.0648
   },
   {
     "id": "spartanburg-sc",
     "metro": "Spartanburg, SC",
     "state": "SC",
-    "homeValue": 274802,
-    "rent": 1739,
-    "appreciation5yr": 0.051
+    "homeValue": 274268,
+    "rent": 1701,
+    "appreciation5yr": 0.0497
   },
   {
     "id": "greeley-co",
     "metro": "Greeley, CO",
     "state": "CO",
-    "homeValue": 488298,
-    "rent": 2552,
-    "appreciation5yr": 0.0099
+    "homeValue": 483621,
+    "rent": 2541,
+    "appreciation5yr": 0.0076
   },
   {
     "id": "lubbock-tx",
     "metro": "Lubbock, TX",
     "state": "TX",
-    "homeValue": 212331,
-    "rent": 1489,
-    "appreciation5yr": 0.025
+    "homeValue": 210030,
+    "rent": 1486,
+    "appreciation5yr": 0.0241
   },
   {
     "id": "clarksville-tn",
     "metro": "Clarksville, TN",
     "state": "TN",
-    "homeValue": 289380,
-    "rent": 1612,
-    "appreciation5yr": 0.0441
+    "homeValue": 287566,
+    "rent": 1579,
+    "appreciation5yr": 0.0417
   },
   {
     "id": "roanoke-va",
     "metro": "Roanoke, VA",
     "state": "VA",
-    "homeValue": 297868,
-    "rent": 1725,
-    "appreciation5yr": 0.0574
+    "homeValue": 295406,
+    "rent": 1688,
+    "appreciation5yr": 0.0581
   },
   {
     "id": "evansville-in",
     "metro": "Evansville, IN",
     "state": "IN",
-    "homeValue": 225370,
-    "rent": 1175,
-    "appreciation5yr": 0.0528
+    "homeValue": 224157,
+    "rent": 1158,
+    "appreciation5yr": 0.0526
   },
   {
     "id": "kingsport-tn",
     "metro": "Kingsport, TN",
     "state": "TN",
-    "homeValue": 242853,
-    "rent": 1622,
-    "appreciation5yr": 0.0619
+    "homeValue": 242637,
+    "rent": 1592,
+    "appreciation5yr": 0.06
   },
   {
     "id": "kennewick-wa",
     "metro": "Kennewick, WA",
     "state": "WA",
-    "homeValue": 436660,
-    "rent": 2272,
-    "appreciation5yr": 0.0272
+    "homeValue": 433138,
+    "rent": 2306,
+    "appreciation5yr": 0.0252
   },
   {
     "id": "utica-ny",
     "metro": "Utica, NY",
     "state": "NY",
-    "homeValue": 231322,
-    "rent": 1942,
-    "appreciation5yr": 0.0691
+    "homeValue": 229505,
+    "rent": 1732,
+    "appreciation5yr": 0.0689
   },
   {
     "id": "hagerstown-md",
     "metro": "Hagerstown, MD",
     "state": "MD",
-    "homeValue": 322655,
-    "rent": 1855,
-    "appreciation5yr": 0.0481
+    "homeValue": 321112,
+    "rent": 1813,
+    "appreciation5yr": 0.0476
   },
   {
     "id": "duluth-mn",
     "metro": "Duluth, MN",
     "state": "MN",
-    "homeValue": 263835,
-    "rent": 1927,
-    "appreciation5yr": 0.0509
+    "homeValue": 258727,
+    "rent": 2119,
+    "appreciation5yr": 0.0507
   },
   {
     "id": "olympia-wa",
     "metro": "Olympia, WA",
     "state": "WA",
-    "homeValue": 521365,
-    "rent": 2683,
-    "appreciation5yr": 0.0211
+    "homeValue": 515492,
+    "rent": 2698,
+    "appreciation5yr": 0.0201
   },
   {
     "id": "longview-tx",
     "metro": "Longview, TX",
     "state": "TX",
-    "homeValue": 218198,
-    "rent": 1548,
-    "appreciation5yr": 0.037
+    "homeValue": 215935,
+    "rent": 1549,
+    "appreciation5yr": 0.0347
   },
   {
     "id": "wilmington-nc",
     "metro": "Wilmington, NC",
     "state": "NC",
-    "homeValue": 443118,
-    "rent": 2165,
-    "appreciation5yr": 0.0512
+    "homeValue": 441901,
+    "rent": 2155,
+    "appreciation5yr": 0.0491
   },
   {
     "id": "san-luis-obispo-ca",
     "metro": "San Luis Obispo, CA",
     "state": "CA",
-    "homeValue": 897657,
-    "rent": 3462,
-    "appreciation5yr": 0.0416
+    "homeValue": 894412,
+    "rent": 3516,
+    "appreciation5yr": 0.0404
   },
   {
     "id": "crestview-fl",
     "metro": "Crestview, FL",
     "state": "FL",
-    "homeValue": 439733,
-    "rent": 2122,
-    "appreciation5yr": 0.0212
+    "homeValue": 437489,
+    "rent": 2153,
+    "appreciation5yr": 0.0185
   },
   {
     "id": "merced-ca",
     "metro": "Merced, CA",
     "state": "CA",
-    "homeValue": 413645,
-    "rent": 2284,
-    "appreciation5yr": 0.0212
+    "homeValue": 412949,
+    "rent": 2228,
+    "appreciation5yr": 0.0189
   },
   {
     "id": "waco-tx",
     "metro": "Waco, TX",
     "state": "TX",
-    "homeValue": 250105,
-    "rent": 1702,
-    "appreciation5yr": 0.0308
+    "homeValue": 249405,
+    "rent": 1741,
+    "appreciation5yr": 0.0289
   },
   {
     "id": "cedar-rapids-ia",
     "metro": "Cedar Rapids, IA",
     "state": "IA",
-    "homeValue": 246602,
-    "rent": 1716,
-    "appreciation5yr": 0.0449
+    "homeValue": 243155,
+    "rent": 1734,
+    "appreciation5yr": 0.0453
   },
   {
     "id": "atlantic-city-nj",
     "metro": "Atlantic City, NJ",
     "state": "NJ",
-    "homeValue": 383091,
-    "rent": 2515,
-    "appreciation5yr": 0.074
+    "homeValue": 384366,
+    "rent": 2588,
+    "appreciation5yr": 0.072
   },
   {
     "id": "bremerton-wa",
     "metro": "Bremerton, WA",
     "state": "WA",
-    "homeValue": 579111,
-    "rent": 2796,
-    "appreciation5yr": 0.0152
+    "homeValue": 573261,
+    "rent": 2766,
+    "appreciation5yr": 0.0144
   },
   {
     "id": "sioux-falls-sd",
     "metro": "Sioux Falls, SD",
     "state": "SD",
-    "homeValue": 338663,
-    "rent": 1783,
-    "appreciation5yr": 0.041
+    "homeValue": 334827,
+    "rent": 1770,
+    "appreciation5yr": 0.0397
   },
   {
     "id": "santa-cruz-ca",
     "metro": "Santa Cruz, CA",
     "state": "CA",
-    "homeValue": 1136154,
-    "rent": 4321,
-    "appreciation5yr": 0.0227
+    "homeValue": 1139854,
+    "rent": 4221,
+    "appreciation5yr": 0.0218
   },
   {
     "id": "erie-pa",
     "metro": "Erie, PA",
     "state": "PA",
-    "homeValue": 222048,
-    "rent": 1385,
-    "appreciation5yr": 0.067
+    "homeValue": 221330,
+    "rent": 1388,
+    "appreciation5yr": 0.0672
   },
   {
     "id": "norwich-ct",
     "metro": "Norwich, CT",
     "state": "CT",
-    "homeValue": 430914,
-    "rent": 2638,
-    "appreciation5yr": 0.0754
+    "homeValue": 428104,
+    "rent": 2544,
+    "appreciation5yr": 0.0768
   },
   {
     "id": "amarillo-tx",
     "metro": "Amarillo, TX",
     "state": "TX",
-    "homeValue": 219579,
-    "rent": 1659,
-    "appreciation5yr": 0.0435
+    "homeValue": 218778,
+    "rent": 1651,
+    "appreciation5yr": 0.0422
   },
   {
     "id": "laredo-tx",
     "metro": "Laredo, TX",
     "state": "TX",
-    "homeValue": 215255,
-    "rent": 1491,
-    "appreciation5yr": 0.0199
+    "homeValue": 214623,
+    "rent": 1441,
+    "appreciation5yr": 0.0195
   },
   {
     "id": "tuscaloosa-al",
     "metro": "Tuscaloosa, AL",
     "state": "AL",
-    "homeValue": 238644,
-    "rent": 1877,
-    "appreciation5yr": 0.0266
+    "homeValue": 236893,
+    "rent": 1913,
+    "appreciation5yr": 0.0256
   },
   {
     "id": "college-station-tx",
     "metro": "College Station, TX",
     "state": "TX",
-    "homeValue": 304972,
-    "rent": 2346,
-    "appreciation5yr": 0.0339
+    "homeValue": 303569,
+    "rent": 2578,
+    "appreciation5yr": 0.032
   },
   {
     "id": "kalamazoo-mi",
     "metro": "Kalamazoo, MI",
     "state": "MI",
-    "homeValue": 274078,
-    "rent": 2021,
-    "appreciation5yr": 0.0443
+    "homeValue": 273221,
+    "rent": 2025,
+    "appreciation5yr": 0.0439
   },
   {
     "id": "lynchburg-va",
     "metro": "Lynchburg, VA",
     "state": "VA",
-    "homeValue": 288388,
-    "rent": 1624,
-    "appreciation5yr": 0.053
+    "homeValue": 285164,
+    "rent": 1584,
+    "appreciation5yr": 0.0529
   },
   {
     "id": "charleston-wv",
     "metro": "Charleston, WV",
     "state": "WV",
-    "homeValue": 147375,
-    "rent": 1314,
-    "appreciation5yr": 0.0435
+    "homeValue": 148751,
+    "rent": 1229,
+    "appreciation5yr": 0.0426
   },
   {
     "id": "yakima-wa",
     "metro": "Yakima, WA",
     "state": "WA",
-    "homeValue": 348084,
-    "rent": 1918,
-    "appreciation5yr": 0.0243
+    "homeValue": 345620,
+    "rent": 1894,
+    "appreciation5yr": 0.0246
   },
   {
     "id": "fargo-nd",
     "metro": "Fargo, ND",
     "state": "ND",
-    "homeValue": 328304,
-    "rent": 2006,
-    "appreciation5yr": 0.0356
+    "homeValue": 323433,
+    "rent": 1991,
+    "appreciation5yr": 0.0353
   },
   {
     "id": "binghamton-ny",
     "metro": "Binghamton, NY",
     "state": "NY",
-    "homeValue": 203310,
-    "rent": 2583,
-    "appreciation5yr": 0.0682
+    "homeValue": 201523,
+    "rent": 2570,
+    "appreciation5yr": 0.0685
   },
   {
     "id": "fort-smith-ar",
     "metro": "Fort Smith, AR",
     "state": "AR",
-    "homeValue": 202649,
-    "rent": 1347,
-    "appreciation5yr": 0.0452
+    "homeValue": 199165,
+    "rent": 1317,
+    "appreciation5yr": 0.0422
   },
   {
     "id": "appleton-wi",
     "metro": "Appleton, WI",
     "state": "WI",
-    "homeValue": 348640,
-    "rent": 1776,
-    "appreciation5yr": 0.07
+    "homeValue": 346164,
+    "rent": 1789,
+    "appreciation5yr": 0.0704
   },
   {
     "id": "topeka-ks",
     "metro": "Topeka, KS",
     "state": "KS",
-    "homeValue": 216883,
-    "rent": 1349,
-    "appreciation5yr": 0.0578
+    "homeValue": 215826,
+    "rent": 1290,
+    "appreciation5yr": 0.0567
   },
   {
     "id": "macon-ga",
     "metro": "Macon, GA",
     "state": "GA",
-    "homeValue": 196903,
-    "rent": 1348,
-    "appreciation5yr": 0.052
+    "homeValue": 196167,
+    "rent": 1349,
+    "appreciation5yr": 0.0508
   },
   {
     "id": "tyler-tx",
     "metro": "Tyler, TX",
     "state": "TX",
-    "homeValue": 267833,
-    "rent": 1698,
-    "appreciation5yr": 0.0394
+    "homeValue": 264782,
+    "rent": 1685,
+    "appreciation5yr": 0.0365
   },
   {
     "id": "barnstable-town-ma",
     "metro": "Barnstable Town, MA",
     "state": "MA",
-    "homeValue": 757453,
-    "rent": 2831,
-    "appreciation5yr": 0.053
+    "homeValue": 757424,
+    "rent": 2849,
+    "appreciation5yr": 0.0528
   },
   {
     "id": "daphne-al",
     "metro": "Daphne, AL",
     "state": "AL",
-    "homeValue": 371460,
-    "rent": 2092,
-    "appreciation5yr": 0.031
+    "homeValue": 371552,
+    "rent": 2102,
+    "appreciation5yr": 0.0289
   },
   {
     "id": "bellingham-wa",
     "metro": "Bellingham, WA",
     "state": "WA",
-    "homeValue": 607630,
-    "rent": 2689,
-    "appreciation5yr": 0.0245
+    "homeValue": 602568,
+    "rent": 2712,
+    "appreciation5yr": 0.0233
   },
   {
     "id": "burlington-vt",
     "metro": "Burlington, VT",
     "state": "VT",
-    "homeValue": 462003,
-    "rent": 3403,
-    "appreciation5yr": 0.038
+    "homeValue": 459196,
+    "rent": 3421,
+    "appreciation5yr": 0.0375
   },
   {
     "id": "rochester-mn",
     "metro": "Rochester, MN",
     "state": "MN",
-    "homeValue": 338327,
-    "rent": 1984,
-    "appreciation5yr": 0.0373
+    "homeValue": 335325,
+    "rent": 2032,
+    "appreciation5yr": 0.0374
   },
   {
     "id": "lafayette-in",
     "metro": "Lafayette, IN",
     "state": "IN",
-    "homeValue": 283136,
-    "rent": 1922,
-    "appreciation5yr": 0.0561
+    "homeValue": 282275,
+    "rent": 1944,
+    "appreciation5yr": 0.055
   },
   {
     "id": "champaign-il",
     "metro": "Champaign, IL",
     "state": "IL",
-    "homeValue": 239230,
+    "homeValue": 234664,
     "rent": 1801,
-    "appreciation5yr": 0.0551
+    "appreciation5yr": 0.0547
   },
   {
     "id": "medford-or",
     "metro": "Medford, OR",
     "state": "OR",
-    "homeValue": 431210,
-    "rent": 2231,
-    "appreciation5yr": 0.0112
+    "homeValue": 428830,
+    "rent": 2233,
+    "appreciation5yr": 0.0097
   },
   {
     "id": "charlottesville-va",
     "metro": "Charlottesville, VA",
     "state": "VA",
-    "homeValue": 464132,
-    "rent": 2489,
-    "appreciation5yr": 0.0416
+    "homeValue": 459504,
+    "rent": 2457,
+    "appreciation5yr": 0.0417
   },
   {
     "id": "lake-charles-la",
     "metro": "Lake Charles, LA",
     "state": "LA",
-    "homeValue": 201631,
-    "rent": 1396,
-    "appreciation5yr": -0.0134
+    "homeValue": 194961,
+    "rent": 1436,
+    "appreciation5yr": -0.0125
   },
   {
     "id": "las-cruces-nm",
     "metro": "Las Cruces, NM",
     "state": "NM",
-    "homeValue": 285348,
-    "rent": 1748,
-    "appreciation5yr": 0.0487
+    "homeValue": 283195,
+    "rent": 1740,
+    "appreciation5yr": 0.0462
   },
   {
     "id": "chico-ca",
     "metro": "Chico, CA",
     "state": "CA",
-    "homeValue": 394069,
-    "rent": 2115,
-    "appreciation5yr": 0.0005
+    "homeValue": 392760,
+    "rent": 2141,
+    "appreciation5yr": 0
   },
   {
     "id": "hilton-head-island-sc",
     "metro": "Hilton Head Island, SC",
     "state": "SC",
-    "homeValue": 521588,
-    "rent": 2598,
-    "appreciation5yr": 0.0582
+    "homeValue": 519623,
+    "rent": 2571,
+    "appreciation5yr": 0.0543
   },
   {
     "id": "athens-ga",
     "metro": "Athens, GA",
     "state": "GA",
-    "homeValue": 367438,
-    "rent": 2144,
-    "appreciation5yr": 0.0538
+    "homeValue": 364171,
+    "rent": 2211,
+    "appreciation5yr": 0.0515
   },
   {
     "id": "lake-havasu-city-az",
     "metro": "Lake Havasu City, AZ",
     "state": "AZ",
-    "homeValue": 349800,
-    "rent": 1783,
-    "appreciation5yr": 0.0159
+    "homeValue": 347362,
+    "rent": 1769,
+    "appreciation5yr": 0.0136
   },
   {
     "id": "columbia-mo",
     "metro": "Columbia, MO",
     "state": "MO",
-    "homeValue": 318695,
-    "rent": 1727,
-    "appreciation5yr": 0.0515
+    "homeValue": 317681,
+    "rent": 1748,
+    "appreciation5yr": 0.0504
   },
   {
     "id": "springfield-il",
     "metro": "Springfield, IL",
     "state": "IL",
-    "homeValue": 200781,
-    "rent": 1532,
-    "appreciation5yr": 0.0561
+    "homeValue": 196319,
+    "rent": 1465,
+    "appreciation5yr": 0.0571
   },
   {
     "id": "houma-la",
     "metro": "Houma, LA",
     "state": "LA",
-    "homeValue": 180980,
-    "rent": 1423,
-    "appreciation5yr": -0.0294
+    "homeValue": 179623,
+    "rent": 1480,
+    "appreciation5yr": -0.0301
   },
   {
     "id": "monroe-la",
     "metro": "Monroe, LA",
     "state": "LA",
-    "homeValue": 166928,
-    "rent": 1295,
-    "appreciation5yr": 0.0225
+    "homeValue": 167871,
+    "rent": 1119,
+    "appreciation5yr": 0.0228
   },
   {
     "id": "elkhart-in",
     "metro": "Elkhart, IN",
     "state": "IN",
-    "homeValue": 266456,
-    "rent": 1551,
-    "appreciation5yr": 0.0572
+    "homeValue": 266040,
+    "rent": 1541,
+    "appreciation5yr": 0.0578
   },
   {
     "id": "johnson-city-tn",
     "metro": "Johnson City, TN",
     "state": "TN",
-    "homeValue": 279665,
-    "rent": 1832,
-    "appreciation5yr": 0.0556
+    "homeValue": 277718,
+    "rent": 1845,
+    "appreciation5yr": 0.0531
   },
   {
     "id": "yuma-az",
     "metro": "Yuma, AZ",
     "state": "AZ",
-    "homeValue": 276761,
-    "rent": 1639,
-    "appreciation5yr": 0.0478
+    "homeValue": 280526,
+    "rent": 1644,
+    "appreciation5yr": 0.0459
   },
   {
     "id": "gainesville-ga",
     "metro": "Gainesville, GA",
     "state": "GA",
-    "homeValue": 385576,
-    "rent": 2168,
-    "appreciation5yr": 0.0437
+    "homeValue": 381409,
+    "rent": 2180,
+    "appreciation5yr": 0.0404
   },
   {
     "id": "jacksonville-nc",
     "metro": "Jacksonville, NC",
     "state": "NC",
-    "homeValue": 290605,
-    "rent": 1625,
-    "appreciation5yr": 0.067
+    "homeValue": 291029,
+    "rent": 1605,
+    "appreciation5yr": 0.0658
   },
   {
     "id": "florence-sc",
     "metro": "Florence, SC",
     "state": "SC",
-    "homeValue": 193284,
-    "rent": 1517,
-    "appreciation5yr": 0.0445
+    "homeValue": 190970,
+    "rent": 1534,
+    "appreciation5yr": 0.0424
   },
   {
     "id": "hilo-hi",
     "metro": "Hilo, HI",
     "state": "HI",
-    "homeValue": 574746,
-    "rent": 2606,
-    "appreciation5yr": 0.0385
+    "homeValue": 567134,
+    "rent": 2626,
+    "appreciation5yr": 0.0364
   },
   {
     "id": "st-cloud-mn",
     "metro": "St. Cloud, MN",
     "state": "MN",
-    "homeValue": 310763,
-    "rent": 1706,
-    "appreciation5yr": 0.0442
+    "homeValue": 306351,
+    "rent": 1747,
+    "appreciation5yr": 0.0438
   },
   {
     "id": "racine-wi",
     "metro": "Racine, WI",
     "state": "WI",
-    "homeValue": 315026,
-    "rent": 1725,
-    "appreciation5yr": 0.0574
+    "homeValue": 312755,
+    "rent": 1769,
+    "appreciation5yr": 0.0575
   },
   {
     "id": "bend-or",
     "metro": "Bend, OR",
     "state": "OR",
-    "homeValue": 658500,
-    "rent": 2702,
-    "appreciation5yr": 0.0091
+    "homeValue": 652573,
+    "rent": 2651,
+    "appreciation5yr": 0.0076
   },
   {
     "id": "saginaw-mi",
     "metro": "Saginaw, MI",
     "state": "MI",
-    "homeValue": 175095,
-    "rent": 1191,
-    "appreciation5yr": 0.0719
+    "homeValue": 171743,
+    "rent": 1164,
+    "appreciation5yr": 0.0737
   },
   {
     "id": "warner-robins-ga",
     "metro": "Warner Robins, GA",
     "state": "GA",
-    "homeValue": 254074,
-    "rent": 1672,
-    "appreciation5yr": 0.0642
+    "homeValue": 253069,
+    "rent": 1686,
+    "appreciation5yr": 0.0629
   },
   {
     "id": "terre-haute-in",
     "metro": "Terre Haute, IN",
     "state": "IN",
-    "homeValue": 165632,
-    "rent": 1093,
-    "appreciation5yr": 0.0539
+    "homeValue": 164700,
+    "rent": 1115,
+    "appreciation5yr": 0.0527
   },
   {
     "id": "torrington-ct",
     "metro": "Torrington, CT",
     "state": "CT",
-    "homeValue": 424058,
-    "rent": 3103,
-    "appreciation5yr": 0.066
+    "homeValue": 423574,
+    "rent": 3326,
+    "appreciation5yr": 0.068
   },
   {
     "id": "punta-gorda-fl",
     "metro": "Punta Gorda, FL",
     "state": "FL",
-    "homeValue": 298912,
-    "rent": 2089,
-    "appreciation5yr": -0.0028
+    "homeValue": 299855,
+    "rent": 2029,
+    "appreciation5yr": -0.0063
   },
   {
     "id": "billings-mt",
     "metro": "Billings, MT",
     "state": "MT",
-    "homeValue": 409623,
-    "rent": 1873,
-    "appreciation5yr": 0.0487
+    "homeValue": 404143,
+    "rent": 1862,
+    "appreciation5yr": 0.0458
   },
   {
     "id": "redding-ca",
     "metro": "Redding, CA",
     "state": "CA",
-    "homeValue": 367694,
-    "rent": 2116,
-    "appreciation5yr": 0.0096
+    "homeValue": 368203,
+    "rent": 2070,
+    "appreciation5yr": 0.0081
   },
   {
     "id": "kingston-ny",
     "metro": "Kingston, NY",
     "state": "NY",
-    "homeValue": 451632,
-    "rent": 2717,
+    "homeValue": 445595,
+    "rent": 2895,
     "appreciation5yr": 0.0608
   },
   {
     "id": "panama-city-fl",
     "metro": "Panama City, FL",
     "state": "FL",
-    "homeValue": 342980,
-    "rent": 2142,
-    "appreciation5yr": 0.0298
+    "homeValue": 340105,
+    "rent": 2088,
+    "appreciation5yr": 0.0265
   },
   {
     "id": "joplin-mo",
     "metro": "Joplin, MO",
     "state": "MO",
-    "homeValue": 226654,
-    "rent": 1402,
-    "appreciation5yr": 0.0582
+    "homeValue": 225461,
+    "rent": 1404,
+    "appreciation5yr": 0.0568
   },
   {
     "id": "dover-de",
     "metro": "Dover, DE",
     "state": "DE",
-    "homeValue": 371872,
-    "rent": 2151,
-    "appreciation5yr": 0.0521
+    "homeValue": 369009,
+    "rent": 2067,
+    "appreciation5yr": 0.0516
+  },
+  {
+    "id": "el-centro-ca",
+    "metro": "El Centro, CA",
+    "state": "CA",
+    "homeValue": 380381,
+    "rent": 2248,
+    "appreciation5yr": 0.0558
   },
   {
     "id": "jackson-tn",
     "metro": "Jackson, TN",
     "state": "TN",
-    "homeValue": 201741,
-    "rent": 1599,
-    "appreciation5yr": 0.0327
+    "homeValue": 200556,
+    "rent": 1573,
+    "appreciation5yr": 0.0283
   },
   {
     "id": "yuba-city-ca",
     "metro": "Yuba City, CA",
     "state": "CA",
-    "homeValue": 425172,
-    "rent": 2399,
-    "appreciation5yr": 0.0137
+    "homeValue": 424104,
+    "rent": 2390,
+    "appreciation5yr": 0.0123
   },
   {
     "id": "bowling-green-ky",
     "metro": "Bowling Green, KY",
     "state": "KY",
-    "homeValue": 257589,
-    "rent": 1652,
-    "appreciation5yr": 0.0435
+    "homeValue": 255381,
+    "rent": 1676,
+    "appreciation5yr": 0.0421
   },
   {
     "id": "st-george-ut",
     "metro": "St. George, UT",
     "state": "UT",
-    "homeValue": 524953,
-    "rent": 2048,
-    "appreciation5yr": 0.0153
+    "homeValue": 520479,
+    "rent": 2059,
+    "appreciation5yr": 0.0126
   },
   {
     "id": "muskegon-mi",
     "metro": "Muskegon, MI",
     "state": "MI",
-    "homeValue": 255238,
-    "rent": 1510,
-    "appreciation5yr": 0.0511
+    "homeValue": 253108,
+    "rent": 1450,
+    "appreciation5yr": 0.0519
   },
   {
     "id": "abilene-tx",
     "metro": "Abilene, TX",
     "state": "TX",
-    "homeValue": 221508,
-    "rent": 2247,
-    "appreciation5yr": 0.0463
+    "homeValue": 222349,
+    "rent": 2146,
+    "appreciation5yr": 0.0469
   },
   {
     "id": "iowa-city-ia",
     "metro": "Iowa City, IA",
     "state": "IA",
-    "homeValue": 300040,
-    "rent": 2264,
-    "appreciation5yr": 0.0445
+    "homeValue": 298537,
+    "rent": 2489,
+    "appreciation5yr": 0.0439
   },
   {
     "id": "auburn-al",
     "metro": "Auburn, AL",
     "state": "AL",
-    "homeValue": 350990,
-    "rent": 1960,
-    "appreciation5yr": 0.0493
+    "homeValue": 346229,
+    "rent": 1879,
+    "appreciation5yr": 0.0475
   },
   {
     "id": "midland-tx",
     "metro": "Midland, TX",
     "state": "TX",
-    "homeValue": 327933,
-    "rent": 2536,
-    "appreciation5yr": 0.0306
+    "homeValue": 328391,
+    "rent": 2532,
+    "appreciation5yr": 0.0303
   },
   {
     "id": "bloomington-il",
     "metro": "Bloomington, IL",
     "state": "IL",
-    "homeValue": 260593,
-    "rent": 1914,
-    "appreciation5yr": 0.0633
+    "homeValue": 256734,
+    "rent": 1950,
+    "appreciation5yr": 0.0637
   },
   {
     "id": "hattiesburg-ms",
     "metro": "Hattiesburg, MS",
     "state": "MS",
-    "homeValue": 213737,
-    "rent": 1501,
-    "appreciation5yr": 0.0359
+    "homeValue": 213441,
+    "rent": 1455,
+    "appreciation5yr": 0.0341
   },
   {
     "id": "oshkosh-wi",
     "metro": "Oshkosh, WI",
     "state": "WI",
-    "homeValue": 304490,
-    "rent": 1681,
-    "appreciation5yr": 0.0607
+    "homeValue": 302542,
+    "rent": 1514,
+    "appreciation5yr": 0.0622
   },
   {
     "id": "eau-claire-wi",
     "metro": "Eau Claire, WI",
     "state": "WI",
-    "homeValue": 321857,
-    "rent": 1220,
-    "appreciation5yr": 0.048
+    "homeValue": 319204,
+    "rent": 1300,
+    "appreciation5yr": 0.0485
   },
   {
     "id": "greenville-nc",
     "metro": "Greenville, NC",
     "state": "NC",
-    "homeValue": 243595,
-    "rent": 1707,
-    "appreciation5yr": 0.0572
+    "homeValue": 240934,
+    "rent": 1744,
+    "appreciation5yr": 0.0553
   },
   {
     "id": "burlington-nc",
     "metro": "Burlington, NC",
     "state": "NC",
-    "homeValue": 290915,
-    "rent": 1716,
-    "appreciation5yr": 0.0567
+    "homeValue": 286980,
+    "rent": 1700,
+    "appreciation5yr": 0.0548
   },
   {
     "id": "waterloo-ia",
     "metro": "Waterloo, IA",
     "state": "IA",
-    "homeValue": 197585,
-    "rent": 1140,
-    "appreciation5yr": 0.0473
+    "homeValue": 196580,
+    "rent": 1314,
+    "appreciation5yr": 0.0467
   },
   {
     "id": "coeur-d-alene-id",
     "metro": "Coeur d'Alene, ID",
     "state": "ID",
-    "homeValue": 606180,
-    "rent": 2388,
-    "appreciation5yr": 0.0224
+    "homeValue": 600701,
+    "rent": 2373,
+    "appreciation5yr": 0.0216
   },
   {
     "id": "east-stroudsburg-pa",
     "metro": "East Stroudsburg, PA",
     "state": "PA",
-    "homeValue": 310976,
-    "rent": 2148,
-    "appreciation5yr": 0.0441
+    "homeValue": 311111,
+    "rent": 2065,
+    "appreciation5yr": 0.0439
   },
   {
     "id": "pueblo-co",
     "metro": "Pueblo, CO",
     "state": "CO",
-    "homeValue": 282306,
-    "rent": 1603,
-    "appreciation5yr": 0.0076
+    "homeValue": 278175,
+    "rent": 1541,
+    "appreciation5yr": 0.0058
   },
   {
     "id": "blacksburg-va",
     "metro": "Blacksburg, VA",
     "state": "VA",
-    "homeValue": 286934,
-    "rent": 1798,
-    "appreciation5yr": 0.0388
+    "homeValue": 280870,
+    "rent": 1966,
+    "appreciation5yr": 0.0376
   },
   {
     "id": "wausau-wi",
     "metro": "Wausau, WI",
     "state": "WI",
-    "homeValue": 270942,
-    "rent": 1486,
-    "appreciation5yr": 0.07
+    "homeValue": 267931,
+    "rent": 1382,
+    "appreciation5yr": 0.0707
   },
   {
     "id": "kahului-hi",
     "metro": "Kahului, HI",
     "state": "HI",
-    "homeValue": 982110,
-    "rent": 3901,
-    "appreciation5yr": 0.0351
+    "homeValue": 974905,
+    "rent": 3740,
+    "appreciation5yr": 0.0324
   },
   {
     "id": "janesville-wi",
     "metro": "Janesville, WI",
     "state": "WI",
-    "homeValue": 296850,
-    "rent": 1608,
-    "appreciation5yr": 0.0683
+    "homeValue": 293496,
+    "rent": 1658,
+    "appreciation5yr": 0.0684
   },
   {
     "id": "tupelo-ms",
     "metro": "Tupelo, MS",
     "state": "MS",
-    "homeValue": 192900,
-    "rent": 1454,
-    "appreciation5yr": 0.0335
+    "homeValue": 192218,
+    "rent": 1446,
+    "appreciation5yr": 0.03
   },
   {
     "id": "bloomington-in",
     "metro": "Bloomington, IN",
     "state": "IN",
-    "homeValue": 297191,
-    "rent": 2598,
-    "appreciation5yr": 0.0398
+    "homeValue": 294910,
+    "rent": 2652,
+    "appreciation5yr": 0.0393
   },
   {
     "id": "odessa-tx",
     "metro": "Odessa, TX",
     "state": "TX",
-    "homeValue": 252406,
-    "rent": 2163,
-    "appreciation5yr": 0.0274
+    "homeValue": 250549,
+    "rent": 2117,
+    "appreciation5yr": 0.0276
   },
   {
     "id": "jackson-mi",
     "metro": "Jackson, MI",
     "state": "MI",
-    "homeValue": 224560,
-    "rent": 1448,
+    "homeValue": 221305,
+    "rent": 1467,
     "appreciation5yr": 0.0394
   },
   {
     "id": "state-college-pa",
     "metro": "State College, PA",
     "state": "PA",
-    "homeValue": 351715,
-    "rent": 2154,
-    "appreciation5yr": 0.0387
+    "homeValue": 350220,
+    "rent": 2241,
+    "appreciation5yr": 0.0393
   },
   {
     "id": "sebastian-fl",
     "metro": "Sebastian, FL",
     "state": "FL",
-    "homeValue": 363706,
-    "rent": 2293,
-    "appreciation5yr": 0.0307
+    "homeValue": 364851,
+    "rent": 2312,
+    "appreciation5yr": 0.0277
   },
   {
     "id": "madera-ca",
     "metro": "Madera, CA",
     "state": "CA",
-    "homeValue": 421924,
-    "rent": 2371,
-    "appreciation5yr": 0.035
+    "homeValue": 420444,
+    "rent": 2422,
+    "appreciation5yr": 0.0324
   },
   {
     "id": "decatur-al",
     "metro": "Decatur, AL",
     "state": "AL",
-    "homeValue": 226560,
-    "rent": 1482,
-    "appreciation5yr": 0.0281
+    "homeValue": 227952,
+    "rent": 1455,
+    "appreciation5yr": 0.026
   },
   {
     "id": "chambersburg-pa",
     "metro": "Chambersburg, PA",
     "state": "PA",
-    "homeValue": 289565,
-    "rent": 1688,
-    "appreciation5yr": 0.0397
+    "homeValue": 289638,
+    "rent": 1638,
+    "appreciation5yr": 0.0383
   },
   {
     "id": "vineland-nj",
     "metro": "Vineland, NJ",
     "state": "NJ",
-    "homeValue": 273043,
-    "rent": 2206,
-    "appreciation5yr": 0.0599
+    "homeValue": 270935,
+    "rent": 2339,
+    "appreciation5yr": 0.0585
   },
   {
     "id": "idaho-falls-id",
     "metro": "Idaho Falls, ID",
     "state": "ID",
-    "homeValue": 408436,
-    "rent": 1854,
-    "appreciation5yr": 0.0135
+    "homeValue": 404086,
+    "rent": 1846,
+    "appreciation5yr": 0.0113
   },
   {
     "id": "grand-junction-co",
     "metro": "Grand Junction, CO",
     "state": "CO",
-    "homeValue": 428680,
-    "rent": 2101,
-    "appreciation5yr": 0.0416
+    "homeValue": 425289,
+    "rent": 2048,
+    "appreciation5yr": 0.0393
   },
   {
     "id": "elizabethtown-ky",
     "metro": "Elizabethtown, KY",
     "state": "KY",
-    "homeValue": 245471,
-    "rent": 1685,
-    "appreciation5yr": 0.0405
+    "homeValue": 242568,
+    "rent": 1595,
+    "appreciation5yr": 0.0387
   },
   {
     "id": "niles-mi",
     "metro": "Niles, MI",
     "state": "MI",
-    "homeValue": 281191,
-    "rent": 1910,
-    "appreciation5yr": 0.0525
+    "homeValue": 279092,
+    "rent": 1964,
+    "appreciation5yr": 0.0522
   },
   {
     "id": "monroe-mi",
     "metro": "Monroe, MI",
     "state": "MI",
-    "homeValue": 270413,
-    "rent": 1623,
-    "appreciation5yr": 0.0498
+    "homeValue": 267973,
+    "rent": 1679,
+    "appreciation5yr": 0.0509
   },
   {
     "id": "santa-fe-nm",
     "metro": "Santa Fe, NM",
     "state": "NM",
-    "homeValue": 548757,
-    "rent": 2810,
-    "appreciation5yr": 0.0294
+    "homeValue": 547013,
+    "rent": 2748,
+    "appreciation5yr": 0.0271
   },
   {
     "id": "concord-nh",
     "metro": "Concord, NH",
     "state": "NH",
-    "homeValue": 486263,
+    "homeValue": 483417,
     "rent": 2700,
-    "appreciation5yr": 0.0663
+    "appreciation5yr": 0.0672
   },
   {
     "id": "alexandria-la",
     "metro": "Alexandria, LA",
     "state": "LA",
-    "homeValue": 171699,
-    "rent": 1139,
-    "appreciation5yr": 0.0146
+    "homeValue": 174687,
+    "rent": 1149,
+    "appreciation5yr": 0.0162
   },
   {
     "id": "traverse-city-mi",
     "metro": "Traverse City, MI",
     "state": "MI",
-    "homeValue": 419457,
-    "rent": 2243,
-    "appreciation5yr": 0.0508
+    "homeValue": 415845,
+    "rent": 2115,
+    "appreciation5yr": 0.0507
   },
   {
     "id": "bangor-me",
     "metro": "Bangor, ME",
     "state": "ME",
-    "homeValue": 277445,
-    "rent": 1886,
-    "appreciation5yr": 0.0561
+    "homeValue": 274203,
+    "rent": 1913,
+    "appreciation5yr": 0.0546
   },
   {
     "id": "homosassa-springs-fl",
     "metro": "Homosassa Springs, FL",
     "state": "FL",
-    "homeValue": 268692,
-    "rent": 1782,
-    "appreciation5yr": 0.0302
+    "homeValue": 270054,
+    "rent": 1737,
+    "appreciation5yr": 0.0268
   },
   {
     "id": "hanford-ca",
     "metro": "Hanford, CA",
     "state": "CA",
-    "homeValue": 363952,
-    "rent": 2190,
-    "appreciation5yr": 0.0421
+    "homeValue": 363192,
+    "rent": 2212,
+    "appreciation5yr": 0.0405
   },
   {
     "id": "jefferson-city-mo",
     "metro": "Jefferson City, MO",
     "state": "MO",
-    "homeValue": 275402,
-    "rent": 1435,
-    "appreciation5yr": 0.0598
+    "homeValue": 273993,
+    "rent": 1340,
+    "appreciation5yr": 0.0593
   },
   {
     "id": "florence-al",
     "metro": "Florence, AL",
     "state": "AL",
-    "homeValue": 215246,
-    "rent": 1474,
-    "appreciation5yr": 0.0447
+    "homeValue": 214149,
+    "rent": 1368,
+    "appreciation5yr": 0.0425
   },
   {
     "id": "dothan-al",
     "metro": "Dothan, AL",
     "state": "AL",
-    "homeValue": 193192,
-    "rent": 1497,
-    "appreciation5yr": 0.0411
+    "homeValue": 191224,
+    "rent": 1532,
+    "appreciation5yr": 0.0377
   },
   {
     "id": "albany-ga",
     "metro": "Albany, GA",
     "state": "GA",
-    "homeValue": 167544,
-    "rent": 1293,
-    "appreciation5yr": 0.0557
+    "homeValue": 165309,
+    "rent": 1251,
+    "appreciation5yr": 0.0535
   },
   {
     "id": "sioux-city-ia",
     "metro": "Sioux City, IA",
     "state": "IA",
-    "homeValue": 224094,
-    "rent": 1448,
-    "appreciation5yr": 0.0469
+    "homeValue": 221812,
+    "rent": 1338,
+    "appreciation5yr": 0.0457
   },
   {
     "id": "wichita-falls-tx",
     "metro": "Wichita Falls, TX",
     "state": "TX",
-    "homeValue": 175703,
-    "rent": 1390,
-    "appreciation5yr": 0.0379
+    "homeValue": 174161,
+    "rent": 1414,
+    "appreciation5yr": 0.0356
   },
   {
     "id": "texarkana-tx",
     "metro": "Texarkana, TX",
     "state": "TX",
-    "homeValue": 183435,
-    "rent": 1465,
-    "appreciation5yr": 0.0067
+    "homeValue": 180772,
+    "rent": 1445,
+    "appreciation5yr": 0.0045
   },
   {
     "id": "valdosta-ga",
     "metro": "Valdosta, GA",
     "state": "GA",
-    "homeValue": 223809,
-    "rent": 1526,
-    "appreciation5yr": 0.0587
+    "homeValue": 223023,
+    "rent": 1458,
+    "appreciation5yr": 0.0564
   },
   {
     "id": "logan-ut",
     "metro": "Logan, UT",
     "state": "UT",
-    "homeValue": 466766,
-    "rent": 1840,
-    "appreciation5yr": 0.03
+    "homeValue": 459426,
+    "rent": 1781,
+    "appreciation5yr": 0.0271
   },
   {
     "id": "flagstaff-az",
     "metro": "Flagstaff, AZ",
     "state": "AZ",
-    "homeValue": 618862,
-    "rent": 2780,
-    "appreciation5yr": 0.0415
+    "homeValue": 619373,
+    "rent": 2689,
+    "appreciation5yr": 0.0392
   },
   {
     "id": "rocky-mount-nc",
     "metro": "Rocky Mount, NC",
     "state": "NC",
-    "homeValue": 197692,
-    "rent": 1412,
-    "appreciation5yr": 0.0519
+    "homeValue": 195514,
+    "rent": 1325,
+    "appreciation5yr": 0.0517
   },
   {
     "id": "pottsville-pa",
     "metro": "Pottsville, PA",
     "state": "PA",
-    "homeValue": 179837,
-    "rent": 1310,
-    "appreciation5yr": 0.065
+    "homeValue": 179748,
+    "rent": 1270,
+    "appreciation5yr": 0.0643
   },
   {
     "id": "dalton-ga",
     "metro": "Dalton, GA",
     "state": "GA",
-    "homeValue": 244989,
-    "rent": 1775,
-    "appreciation5yr": 0.0498
+    "homeValue": 242767,
+    "rent": 1731,
+    "appreciation5yr": 0.0467
   },
   {
     "id": "lebanon-pa",
     "metro": "Lebanon, PA",
     "state": "PA",
-    "homeValue": 319853,
-    "rent": 1606,
-    "appreciation5yr": 0.0652
+    "homeValue": 318252,
+    "rent": 1536,
+    "appreciation5yr": 0.0657
   },
   {
     "id": "morristown-tn",
     "metro": "Morristown, TN",
     "state": "TN",
-    "homeValue": 297011,
-    "rent": 1836,
-    "appreciation5yr": 0.0628
+    "homeValue": 295192,
+    "rent": 1815,
+    "appreciation5yr": 0.0602
   },
   {
     "id": "winchester-va",
     "metro": "Winchester, VA",
     "state": "VA",
-    "homeValue": 384629,
-    "rent": 1954,
-    "appreciation5yr": 0.041
+    "homeValue": 382187,
+    "rent": 2016,
+    "appreciation5yr": 0.0406
   },
   {
     "id": "wheeling-wv",
     "metro": "Wheeling, WV",
     "state": "OH",
-    "homeValue": 141159,
-    "rent": 1150,
-    "appreciation5yr": 0.0267
+    "homeValue": 139906,
+    "rent": 1122,
+    "appreciation5yr": 0.0275
   },
   {
     "id": "morgantown-wv",
     "metro": "Morgantown, WV",
     "state": "WV",
-    "homeValue": 224690,
-    "rent": 1772,
-    "appreciation5yr": 0.0338
+    "homeValue": 221832,
+    "rent": 1791,
+    "appreciation5yr": 0.0335
   },
   {
     "id": "la-crosse-wi",
     "metro": "La Crosse, WI",
     "state": "WI",
-    "homeValue": 330730,
-    "rent": 1891,
-    "appreciation5yr": 0.0517
+    "homeValue": 329508,
+    "rent": 1909,
+    "appreciation5yr": 0.0511
   },
   {
     "id": "napa-ca",
     "metro": "Napa, CA",
     "state": "CA",
-    "homeValue": 869373,
-    "rent": 3877,
-    "appreciation5yr": 0.0051
+    "homeValue": 862102,
+    "rent": 3900,
+    "appreciation5yr": 0.005
   },
   {
     "id": "rapid-city-sd",
     "metro": "Rapid City, SD",
     "state": "SD",
-    "homeValue": 370125,
-    "rent": 1980,
-    "appreciation5yr": 0.0474
+    "homeValue": 369545,
+    "rent": 1931,
+    "appreciation5yr": 0.0458
   },
   {
     "id": "sumter-sc",
     "metro": "Sumter, SC",
     "state": "SC",
-    "homeValue": 200155,
-    "rent": 1612,
-    "appreciation5yr": 0.0261
+    "homeValue": 199102,
+    "rent": 1629,
+    "appreciation5yr": 0.0252
   },
   {
     "id": "eureka-ca",
     "metro": "Eureka, CA",
     "state": "CA",
-    "homeValue": 412732,
-    "rent": 2267,
-    "appreciation5yr": -0.0212
+    "homeValue": 421717,
+    "rent": 2228,
+    "appreciation5yr": -0.0225
   },
   {
     "id": "springfield-oh",
     "metro": "Springfield, OH",
     "state": "OH",
-    "homeValue": 199688,
-    "rent": 1353,
-    "appreciation5yr": 0.0675
+    "homeValue": 198664,
+    "rent": 1343,
+    "appreciation5yr": 0.0684
   },
   {
     "id": "harrisonburg-va",
     "metro": "Harrisonburg, VA",
     "state": "VA",
-    "homeValue": 350368,
-    "rent": 1820,
-    "appreciation5yr": 0.0466
+    "homeValue": 347861,
+    "rent": 1827,
+    "appreciation5yr": 0.0467
   },
   {
     "id": "battle-creek-mi",
     "metro": "Battle Creek, MI",
     "state": "MI",
-    "homeValue": 190005,
-    "rent": 1679,
-    "appreciation5yr": 0.0443
+    "homeValue": 188247,
+    "rent": 1632,
+    "appreciation5yr": 0.0425
   },
   {
     "id": "sherman-tx",
     "metro": "Sherman, TX",
     "state": "TX",
-    "homeValue": 280299,
-    "rent": 1664,
-    "appreciation5yr": 0.017
+    "homeValue": 278075,
+    "rent": 1629,
+    "appreciation5yr": 0.0145
   },
   {
     "id": "manhattan-ks",
     "metro": "Manhattan, KS",
     "state": "KS",
-    "homeValue": 268008,
-    "rent": 1509,
+    "homeValue": 266562,
+    "rent": 1567,
     "appreciation5yr": 0.0493
   },
   {
     "id": "carbondale-il",
     "metro": "Carbondale, IL",
     "state": "IL",
-    "homeValue": 151421,
-    "rent": 1039,
-    "appreciation5yr": 0.0371
+    "homeValue": 148463,
+    "rent": 1135,
+    "appreciation5yr": 0.0359
   },
   {
     "id": "johnstown-pa",
     "metro": "Johnstown, PA",
     "state": "PA",
-    "homeValue": 124303,
-    "rent": 984,
-    "appreciation5yr": -0.0275
+    "homeValue": 115086,
+    "rent": 946,
+    "appreciation5yr": -0.0313
   },
   {
     "id": "jonesboro-ar",
     "metro": "Jonesboro, AR",
     "state": "AR",
-    "homeValue": 203787,
-    "rent": 1521,
-    "appreciation5yr": 0.0365
+    "homeValue": 201666,
+    "rent": 1549,
+    "appreciation5yr": 0.0336
   },
   {
     "id": "bismarck-nd",
     "metro": "Bismarck, ND",
     "state": "ND",
-    "homeValue": 356127,
-    "rent": 1894,
-    "appreciation5yr": 0.0462
+    "homeValue": 355425,
+    "rent": 2101,
+    "appreciation5yr": 0.0457
   },
   {
     "id": "hammond-la",
     "metro": "Hammond, LA",
     "state": "LA",
-    "homeValue": 221759,
-    "rent": 1660,
-    "appreciation5yr": -0.0038
+    "homeValue": 222565,
+    "rent": 1609,
+    "appreciation5yr": -0.005
   },
   {
     "id": "pittsfield-ma",
     "metro": "Pittsfield, MA",
     "state": "MA",
-    "homeValue": 389980,
-    "rent": 2767,
-    "appreciation5yr": 0.0554
+    "homeValue": 385697,
+    "rent": 2828,
+    "appreciation5yr": 0.0551
   },
   {
     "id": "mount-vernon-wa",
     "metro": "Mount Vernon, WA",
     "state": "WA",
-    "homeValue": 576334,
-    "rent": 2754,
-    "appreciation5yr": 0.0254
+    "homeValue": 571437,
+    "rent": 2733,
+    "appreciation5yr": 0.0238
   },
   {
     "id": "jamestown-ny",
     "metro": "Jamestown, NY",
     "state": "NY",
-    "homeValue": 180656,
-    "rent": 1509,
-    "appreciation5yr": 0.0657
+    "homeValue": 178903,
+    "rent": 1471,
+    "appreciation5yr": 0.0643
   },
   {
     "id": "the-villages-fl",
     "metro": "The Villages, FL",
     "state": "FL",
-    "homeValue": 387785,
-    "rent": 1955,
-    "appreciation5yr": 0.0335
+    "homeValue": 387743,
+    "rent": 2111,
+    "appreciation5yr": 0.0295
   },
   {
     "id": "albany-or",
     "metro": "Albany, OR",
     "state": "OR",
-    "homeValue": 408252,
-    "rent": 2141,
-    "appreciation5yr": 0.0296
+    "homeValue": 402942,
+    "rent": 2092,
+    "appreciation5yr": 0.0279
+  },
+  {
+    "id": "glens-falls-ny",
+    "metro": "Glens Falls, NY",
+    "state": "NY",
+    "homeValue": 311633,
+    "rent": 2267,
+    "appreciation5yr": 0.053
   },
   {
     "id": "lawton-ok",
     "metro": "Lawton, OK",
     "state": "OK",
-    "homeValue": 156702,
-    "rent": 1231,
-    "appreciation5yr": 0.051
+    "homeValue": 155465,
+    "rent": 1210,
+    "appreciation5yr": 0.05
   },
   {
     "id": "cleveland-tn",
     "metro": "Cleveland, TN",
     "state": "TN",
-    "homeValue": 306048,
-    "rent": 1569,
-    "appreciation5yr": 0.0504
+    "homeValue": 305621,
+    "rent": 1590,
+    "appreciation5yr": 0.0474
   },
   {
     "id": "sierra-vista-az",
     "metro": "Sierra Vista, AZ",
     "state": "AZ",
-    "homeValue": 260537,
-    "rent": 1672,
-    "appreciation5yr": 0.0265
+    "homeValue": 258041,
+    "rent": 1592,
+    "appreciation5yr": 0.0241
   },
   {
     "id": "ames-ia",
     "metro": "Ames, IA",
     "state": "IA",
-    "homeValue": 277302,
-    "rent": 1504,
-    "appreciation5yr": 0.0406
+    "homeValue": 274332,
+    "rent": 1622,
+    "appreciation5yr": 0.0396
   },
   {
     "id": "mansfield-oh",
     "metro": "Mansfield, OH",
     "state": "OH",
-    "homeValue": 198722,
-    "rent": 1281,
-    "appreciation5yr": 0.0706
+    "homeValue": 197090,
+    "rent": 1221,
+    "appreciation5yr": 0.0699
   },
   {
     "id": "staunton-va",
     "metro": "Staunton, VA",
     "state": "VA",
-    "homeValue": 334739,
-    "rent": 1790,
-    "appreciation5yr": 0.0493
+    "homeValue": 330730,
+    "rent": 1779,
+    "appreciation5yr": 0.0499
   },
   {
     "id": "augusta-me",
     "metro": "Augusta, ME",
     "state": "ME",
-    "homeValue": 315691,
-    "rent": 2065,
-    "appreciation5yr": 0.0538
+    "homeValue": 310580,
+    "rent": 1875,
+    "appreciation5yr": 0.0534
   },
   {
     "id": "altoona-pa",
     "metro": "Altoona, PA",
     "state": "PA",
-    "homeValue": 175414,
-    "rent": 1034,
-    "appreciation5yr": 0.0306
+    "homeValue": 172346,
+    "rent": 1078,
+    "appreciation5yr": 0.0299
   },
   {
     "id": "new-bern-nc",
     "metro": "New Bern, NC",
     "state": "NC",
-    "homeValue": 262128,
-    "rent": 1773,
-    "appreciation5yr": 0.0647
+    "homeValue": 261372,
+    "rent": 1766,
+    "appreciation5yr": 0.0642
   },
   {
     "id": "farmington-nm",
     "metro": "Farmington, NM",
     "state": "NM",
-    "homeValue": 273561,
-    "rent": 1741,
-    "appreciation5yr": 0.0577
+    "homeValue": 276066,
+    "rent": 1802,
+    "appreciation5yr": 0.0551
   },
   {
     "id": "st-joseph-mo",
     "metro": "St. Joseph, MO",
     "state": "MO",
-    "homeValue": 211906,
-    "rent": 1174,
-    "appreciation5yr": 0.0509
+    "homeValue": 212074,
+    "rent": 1201,
+    "appreciation5yr": 0.0492
   },
   {
     "id": "san-angelo-tx",
     "metro": "San Angelo, TX",
     "state": "TX",
-    "homeValue": 227072,
-    "rent": 1595,
-    "appreciation5yr": 0.0121
+    "homeValue": 223336,
+    "rent": 1555,
+    "appreciation5yr": 0.0086
   },
   {
     "id": "wenatchee-wa",
     "metro": "Wenatchee, WA",
     "state": "WA",
-    "homeValue": 517598,
-    "rent": 2426,
-    "appreciation5yr": 0.0176
+    "homeValue": 512388,
+    "rent": 2395,
+    "appreciation5yr": 0.0162
   },
   {
     "id": "owensboro-ky",
     "metro": "Owensboro, KY",
     "state": "KY",
-    "homeValue": 213968,
-    "rent": 1417,
-    "appreciation5yr": 0.0534
+    "homeValue": 212371,
+    "rent": 1516,
+    "appreciation5yr": 0.0518
   },
   {
     "id": "holland-mi",
     "metro": "Holland, MI",
     "state": "MI",
-    "homeValue": 346455,
-    "rent": 2003,
-    "appreciation5yr": 0.053
+    "homeValue": 342791,
+    "rent": 1940,
+    "appreciation5yr": 0.0527
   },
   {
     "id": "lumberton-nc",
     "metro": "Lumberton, NC",
     "state": "NC",
-    "homeValue": 136519,
-    "rent": 1200,
-    "appreciation5yr": 0.0502
+    "homeValue": 134180,
+    "rent": 1254,
+    "appreciation5yr": 0.0489
   },
   {
     "id": "lawrence-ks",
     "metro": "Lawrence, KS",
     "state": "KS",
-    "homeValue": 335609,
-    "rent": 1972,
-    "appreciation5yr": 0.0526
+    "homeValue": 332669,
+    "rent": 2080,
+    "appreciation5yr": 0.0527
   },
   {
     "id": "goldsboro-nc",
     "metro": "Goldsboro, NC",
     "state": "NC",
-    "homeValue": 179062,
-    "rent": 1622,
-    "appreciation5yr": 0.0312
+    "homeValue": 178973,
+    "rent": 1579,
+    "appreciation5yr": 0.0295
   },
   {
     "id": "watertown-ny",
     "metro": "Watertown, NY",
     "state": "NY",
-    "homeValue": 234096,
+    "homeValue": 231180,
     "rent": 1758,
     "appreciation5yr": 0.0556
   },
@@ -2715,496 +2731,480 @@
     "id": "sheboygan-wi",
     "metro": "Sheboygan, WI",
     "state": "WI",
-    "homeValue": 324230,
-    "rent": 1357,
-    "appreciation5yr": 0.0736
+    "homeValue": 320397,
+    "rent": 1368,
+    "appreciation5yr": 0.0748
   },
   {
     "id": "weirton-wv",
     "metro": "Weirton, WV",
     "state": "OH",
-    "homeValue": 131692,
-    "rent": 1041,
-    "appreciation5yr": 0.0429
+    "homeValue": 130579,
+    "rent": 1062,
+    "appreciation5yr": 0.0438
   },
   {
     "id": "missoula-mt",
     "metro": "Missoula, MT",
     "state": "MT",
-    "homeValue": 569814,
-    "rent": 2544,
-    "appreciation5yr": 0.0387
+    "homeValue": 564723,
+    "rent": 2457,
+    "appreciation5yr": 0.0371
   },
   {
     "id": "bozeman-mt",
     "metro": "Bozeman, MT",
     "state": "MT",
-    "homeValue": 697749,
-    "rent": 2867,
+    "homeValue": 692109,
+    "rent": 2903,
     "appreciation5yr": 0.0208
   },
   {
     "id": "anniston-al",
     "metro": "Anniston, AL",
     "state": "AL",
-    "homeValue": 170423,
-    "rent": 1193,
-    "appreciation5yr": 0.0265
+    "homeValue": 168990,
+    "rent": 1219,
+    "appreciation5yr": 0.0251
   },
   {
     "id": "beckley-wv",
     "metro": "Beckley, WV",
     "state": "WV",
-    "homeValue": 150151,
-    "rent": 1141,
-    "appreciation5yr": 0.0589
+    "homeValue": 148333,
+    "rent": 1167,
+    "appreciation5yr": 0.0594
   },
   {
     "id": "williamsport-pa",
     "metro": "Williamsport, PA",
     "state": "PA",
-    "homeValue": 235744,
-    "rent": 1236,
-    "appreciation5yr": 0.0473
+    "homeValue": 235242,
+    "rent": 1184,
+    "appreciation5yr": 0.0476
   },
   {
     "id": "brunswick-ga",
     "metro": "Brunswick, GA",
     "state": "GA",
-    "homeValue": 319696,
-    "rent": 1980,
-    "appreciation5yr": 0.0494
+    "homeValue": 318265,
+    "rent": 1926,
+    "appreciation5yr": 0.0478
   },
   {
     "id": "california-md",
     "metro": "California, MD",
     "state": "MD",
-    "homeValue": 431397,
-    "rent": 2476,
-    "appreciation5yr": 0.0307
+    "homeValue": 429661,
+    "rent": 2414,
+    "appreciation5yr": 0.0302
   },
   {
     "id": "twin-falls-id",
     "metro": "Twin Falls, ID",
     "state": "ID",
-    "homeValue": 383134,
-    "rent": 1838,
-    "appreciation5yr": 0.0318
+    "homeValue": 381705,
+    "rent": 1834,
+    "appreciation5yr": 0.0284
   },
   {
     "id": "cookeville-tn",
     "metro": "Cookeville, TN",
     "state": "TN",
-    "homeValue": 290625,
-    "rent": 1783,
-    "appreciation5yr": 0.0437
+    "homeValue": 290189,
+    "rent": 1700,
+    "appreciation5yr": 0.0407
   },
   {
     "id": "muncie-in",
     "metro": "Muncie, IN",
     "state": "IN",
-    "homeValue": 168798,
-    "rent": 1297,
-    "appreciation5yr": 0.0673
+    "homeValue": 168975,
+    "rent": 1328,
+    "appreciation5yr": 0.0664
   },
   {
     "id": "michigan-city-in",
     "metro": "Michigan City, IN",
     "state": "IN",
-    "homeValue": 258619,
-    "rent": 1625,
-    "appreciation5yr": 0.0618
+    "homeValue": 257664,
+    "rent": 1588,
+    "appreciation5yr": 0.0612
   },
   {
     "id": "roseburg-or",
     "metro": "Roseburg, OR",
     "state": "OR",
-    "homeValue": 339366,
-    "rent": 1744,
-    "appreciation5yr": 0.0278
+    "homeValue": 336943,
+    "rent": 1731,
+    "appreciation5yr": 0.0249
   },
   {
     "id": "longview-wa",
     "metro": "Longview, WA",
     "state": "WA",
-    "homeValue": 417833,
-    "rent": 1869,
-    "appreciation5yr": 0.0194
+    "homeValue": 410716,
+    "rent": 1749,
+    "appreciation5yr": 0.0187
   },
   {
     "id": "kankakee-il",
     "metro": "Kankakee, IL",
     "state": "IL",
-    "homeValue": 227165,
-    "rent": 1558,
-    "appreciation5yr": 0.0566
+    "homeValue": 223486,
+    "rent": 1554,
+    "appreciation5yr": 0.0569
   },
   {
     "id": "bluefield-wv",
     "metro": "Bluefield, WV",
     "state": "VA",
-    "homeValue": 147251,
-    "rent": 883,
-    "appreciation5yr": 0.0555
+    "homeValue": 145953,
+    "rent": 940,
+    "appreciation5yr": 0.0547
   },
   {
     "id": "show-low-az",
     "metro": "Show Low, AZ",
     "state": "AZ",
-    "homeValue": 393924,
-    "rent": 2086,
-    "appreciation5yr": 0.0272
+    "homeValue": 389038,
+    "rent": 1950,
+    "appreciation5yr": 0.0244
   },
   {
     "id": "richmond-ky",
     "metro": "Richmond, KY",
     "state": "KY",
-    "homeValue": 262983,
-    "rent": 1558,
-    "appreciation5yr": 0.0531
+    "homeValue": 258500,
+    "rent": 1561,
+    "appreciation5yr": 0.0524
   },
   {
     "id": "tullahoma-tn",
     "metro": "Tullahoma, TN",
     "state": "TN",
-    "homeValue": 313386,
-    "rent": 1628,
-    "appreciation5yr": 0.054
+    "homeValue": 310174,
+    "rent": 1572,
+    "appreciation5yr": 0.0506
   },
   {
     "id": "whitewater-wi",
     "metro": "Whitewater, WI",
     "state": "WI",
-    "homeValue": 405535,
-    "rent": 2720,
-    "appreciation5yr": 0.047
+    "homeValue": 400239,
+    "rent": 2643,
+    "appreciation5yr": 0.0471
   },
   {
     "id": "ithaca-ny",
     "metro": "Ithaca, NY",
     "state": "NY",
-    "homeValue": 350378,
-    "rent": 2434,
-    "appreciation5yr": 0.0585
+    "homeValue": 346787,
+    "rent": 2462,
+    "appreciation5yr": 0.0566
   },
   {
     "id": "grand-forks-nd",
     "metro": "Grand Forks, ND",
     "state": "MN",
-    "homeValue": 283094,
-    "rent": 1611,
+    "homeValue": 278896,
+    "rent": 1559,
     "appreciation5yr": 0.0455
   },
   {
     "id": "decatur-il",
     "metro": "Decatur, IL",
     "state": "IL",
-    "homeValue": 124660,
-    "rent": 1123,
-    "appreciation5yr": 0.0533
+    "homeValue": 121871,
+    "rent": 1197,
+    "appreciation5yr": 0.0516
   },
   {
     "id": "lagrange-ga",
     "metro": "LaGrange, GA",
     "state": "GA",
-    "homeValue": 201127,
-    "rent": 1328,
-    "appreciation5yr": 0.0618
+    "homeValue": 199545,
+    "rent": 1183,
+    "appreciation5yr": 0.0602
   },
   {
     "id": "bay-city-mi",
     "metro": "Bay City, MI",
     "state": "MI",
-    "homeValue": 186132,
-    "rent": 1119,
-    "appreciation5yr": 0.0643
-  },
-  {
-    "id": "fond-du-lac-wi",
-    "metro": "Fond du Lac, WI",
-    "state": "WI",
-    "homeValue": 291660,
-    "rent": 1449,
-    "appreciation5yr": 0.0678
+    "homeValue": 183213,
+    "rent": 1129,
+    "appreciation5yr": 0.0648
   },
   {
     "id": "gettysburg-pa",
     "metro": "Gettysburg, PA",
     "state": "PA",
-    "homeValue": 331648,
+    "homeValue": 331538,
     "rent": 1630,
-    "appreciation5yr": 0.0485
-  },
-  {
-    "id": "gadsden-al",
-    "metro": "Gadsden, AL",
-    "state": "AL",
-    "homeValue": 185225,
-    "rent": 1176,
-    "appreciation5yr": 0.0423
+    "appreciation5yr": 0.0488
   },
   {
     "id": "kalispell-mt",
     "metro": "Kalispell, MT",
     "state": "MT",
-    "homeValue": 646137,
-    "rent": 2577,
-    "appreciation5yr": 0.0405
+    "homeValue": 642823,
+    "rent": 2507,
+    "appreciation5yr": 0.0368
   },
   {
     "id": "danville-va",
     "metro": "Danville, VA",
     "state": "VA",
-    "homeValue": 165829,
-    "rent": 1316,
-    "appreciation5yr": 0.0574
+    "homeValue": 163417,
+    "rent": 1260,
+    "appreciation5yr": 0.0553
   },
   {
     "id": "mankato-mn",
     "metro": "Mankato, MN",
     "state": "MN",
-    "homeValue": 305707,
-    "rent": 1824,
-    "appreciation5yr": 0.0454
+    "homeValue": 302259,
+    "rent": 1954,
+    "appreciation5yr": 0.0452
   },
   {
     "id": "lima-oh",
     "metro": "Lima, OH",
     "state": "OH",
-    "homeValue": 190694,
-    "rent": 1323,
-    "appreciation5yr": 0.059
+    "homeValue": 189989,
+    "rent": 1292,
+    "appreciation5yr": 0.06
   },
   {
     "id": "truckee-ca",
     "metro": "Truckee, CA",
     "state": "CA",
-    "homeValue": 610268,
-    "rent": 3215,
-    "appreciation5yr": -0.0023
+    "homeValue": 608919,
+    "rent": 2953,
+    "appreciation5yr": -0.0022
   },
   {
     "id": "sebring-fl",
     "metro": "Sebring, FL",
     "state": "FL",
-    "homeValue": 231288,
-    "rent": 1626,
-    "appreciation5yr": 0.0456
+    "homeValue": 229655,
+    "rent": 1545,
+    "appreciation5yr": 0.0413
   },
   {
     "id": "cheyenne-wy",
     "metro": "Cheyenne, WY",
     "state": "WY",
-    "homeValue": 390070,
-    "rent": 2104,
-    "appreciation5yr": 0.0299
+    "homeValue": 389990,
+    "rent": 2120,
+    "appreciation5yr": 0.0294
   },
   {
     "id": "hot-springs-ar",
     "metro": "Hot Springs, AR",
     "state": "AR",
-    "homeValue": 243715,
-    "rent": 1433,
-    "appreciation5yr": 0.0425
+    "homeValue": 242233,
+    "rent": 1511,
+    "appreciation5yr": 0.0399
   },
   {
     "id": "shelby-nc",
     "metro": "Shelby, NC",
     "state": "NC",
-    "homeValue": 210558,
-    "rent": 1234,
-    "appreciation5yr": 0.0214
+    "homeValue": 203735,
+    "rent": 1305,
+    "appreciation5yr": 0.0211
   },
   {
     "id": "dubuque-ia",
     "metro": "Dubuque, IA",
     "state": "IA",
-    "homeValue": 277234,
-    "rent": 1549,
-    "appreciation5yr": 0.0543
+    "homeValue": 275686,
+    "rent": 1633,
+    "appreciation5yr": 0.054
   },
   {
     "id": "meridian-ms",
     "metro": "Meridian, MS",
     "state": "MS",
-    "homeValue": 117032,
-    "rent": 1579,
-    "appreciation5yr": -0.0007
+    "homeValue": 115904,
+    "rent": 1520,
+    "appreciation5yr": -0.0052
   },
   {
     "id": "pinehurst-nc",
     "metro": "Pinehurst, NC",
     "state": "NC",
-    "homeValue": 410132,
-    "rent": 2144,
-    "appreciation5yr": 0.0526
+    "homeValue": 406678,
+    "rent": 2122,
+    "appreciation5yr": 0.0506
   },
   {
     "id": "paducah-ky",
     "metro": "Paducah, KY",
     "state": "KY",
-    "homeValue": 172916,
-    "rent": 1328,
-    "appreciation5yr": 0.0488
+    "homeValue": 169109,
+    "rent": 1272,
+    "appreciation5yr": 0.049
   },
   {
     "id": "victoria-tx",
     "metro": "Victoria, TX",
     "state": "TX",
-    "homeValue": 220045,
-    "rent": 1522,
-    "appreciation5yr": 0.0257
+    "homeValue": 218644,
+    "rent": 1482,
+    "appreciation5yr": 0.0244
   },
   {
     "id": "rome-ga",
     "metro": "Rome, GA",
     "state": "GA",
-    "homeValue": 232906,
-    "rent": 1529,
-    "appreciation5yr": 0.0493
+    "homeValue": 231380,
+    "rent": 1455,
+    "appreciation5yr": 0.0455
   },
   {
     "id": "sevierville-tn",
     "metro": "Sevierville, TN",
     "state": "TN",
-    "homeValue": 406740,
-    "rent": 2282,
-    "appreciation5yr": 0.0156
+    "homeValue": 405905,
+    "rent": 2271,
+    "appreciation5yr": 0.0126
   },
   {
     "id": "moses-lake-wa",
     "metro": "Moses Lake, WA",
     "state": "WA",
-    "homeValue": 355465,
-    "rent": 1877,
-    "appreciation5yr": 0.0299
+    "homeValue": 351489,
+    "rent": 1840,
+    "appreciation5yr": 0.0268
   },
   {
     "id": "ashtabula-oh",
     "metro": "Ashtabula, OH",
     "state": "OH",
-    "homeValue": 182537,
-    "rent": 1379,
-    "appreciation5yr": 0.0659
+    "homeValue": 182276,
+    "rent": 1459,
+    "appreciation5yr": 0.066
   },
   {
     "id": "cape-girardeau-mo",
     "metro": "Cape Girardeau, MO",
     "state": "MO",
-    "homeValue": 225700,
-    "rent": 1333,
+    "homeValue": 224581,
+    "rent": 1454,
     "appreciation5yr": 0.0457
   },
   {
     "id": "albertville-al",
     "metro": "Albertville, AL",
     "state": "AL",
-    "homeValue": 240098,
-    "rent": 1387,
-    "appreciation5yr": 0.0382
+    "homeValue": 238821,
+    "rent": 1307,
+    "appreciation5yr": 0.0356
   },
   {
     "id": "fairbanks-ak",
     "metro": "Fairbanks, AK",
     "state": "AK",
-    "homeValue": 314300,
-    "rent": 2331,
-    "appreciation5yr": 0.0145
+    "homeValue": 311129,
+    "rent": 2381,
+    "appreciation5yr": 0.0137
   },
   {
     "id": "brainerd-mn",
     "metro": "Brainerd, MN",
     "state": "MN",
-    "homeValue": 358249,
-    "rent": 1881,
-    "appreciation5yr": 0.0506
+    "homeValue": 354889,
+    "rent": 1850,
+    "appreciation5yr": 0.0495
   },
   {
     "id": "cumberland-md",
     "metro": "Cumberland, MD",
     "state": "MD",
-    "homeValue": 167830,
-    "rent": 1225,
-    "appreciation5yr": 0.0437
-  },
-  {
-    "id": "ocean-city-nj",
-    "metro": "Ocean City, NJ",
-    "state": "NJ",
-    "homeValue": 813023,
-    "rent": 2383,
-    "appreciation5yr": 0.0654
+    "homeValue": 168111,
+    "rent": 1197,
+    "appreciation5yr": 0.0425
   },
   {
     "id": "corvallis-or",
     "metro": "Corvallis, OR",
     "state": "OR",
-    "homeValue": 553196,
-    "rent": 2475,
-    "appreciation5yr": 0.0327
+    "homeValue": 547418,
+    "rent": 2438,
+    "appreciation5yr": 0.0309
   },
   {
     "id": "pocatello-id",
     "metro": "Pocatello, ID",
     "state": "ID",
-    "homeValue": 348642,
-    "rent": 1513,
-    "appreciation5yr": 0.0349
+    "homeValue": 346687,
+    "rent": 1475,
+    "appreciation5yr": 0.0319
+  },
+  {
+    "id": "corning-ny",
+    "metro": "Corning, NY",
+    "state": "NY",
+    "homeValue": 172409,
+    "rent": 975,
+    "appreciation5yr": 0.0424
   },
   {
     "id": "sunbury-pa",
     "metro": "Sunbury, PA",
     "state": "PA",
-    "homeValue": 175441,
-    "rent": 1034,
-    "appreciation5yr": 0.0297
+    "homeValue": 163610,
+    "rent": 1000,
+    "appreciation5yr": 0.031
   },
   {
     "id": "ukiah-ca",
     "metro": "Ukiah, CA",
     "state": "CA",
-    "homeValue": 480687,
-    "rent": 2447,
-    "appreciation5yr": -0.0438
+    "homeValue": 484840,
+    "rent": 2476,
+    "appreciation5yr": -0.0453
   },
   {
     "id": "hermiston-or",
     "metro": "Hermiston, OR",
     "state": "OR",
-    "homeValue": 312088,
-    "rent": 1809,
-    "appreciation5yr": 0.0366
+    "homeValue": 311945,
+    "rent": 1762,
+    "appreciation5yr": 0.0345
   },
   {
     "id": "clarksburg-wv",
     "metro": "Clarksburg, WV",
     "state": "WV",
-    "homeValue": 154388,
-    "rent": 1246,
-    "appreciation5yr": 0.0254
-  },
-  {
-    "id": "parkersburg-wv",
-    "metro": "Parkersburg, WV",
-    "state": "WV",
-    "homeValue": 168563,
-    "rent": 1427,
-    "appreciation5yr": 0.0396
+    "homeValue": 151543,
+    "rent": 1288,
+    "appreciation5yr": 0.0244
   },
   {
     "id": "pine-bluff-ar",
     "metro": "Pine Bluff, AR",
     "state": "AR",
-    "homeValue": 101811,
-    "rent": 937,
-    "appreciation5yr": -0.003
+    "homeValue": 97258,
+    "rent": 951,
+    "appreciation5yr": -0.0076
   },
   {
     "id": "grants-pass-or",
     "metro": "Grants Pass, OR",
     "state": "OR",
-    "homeValue": 388435,
-    "rent": 1843,
-    "appreciation5yr": 0.0049
+    "homeValue": 384114,
+    "rent": 1802,
+    "appreciation5yr": 0.0029
+  },
+  {
+    "id": "cullman-al",
+    "metro": "Cullman, AL",
+    "state": "AL",
+    "homeValue": 253997,
+    "rent": 1563,
+    "appreciation5yr": 0.0335
   }
 ]
