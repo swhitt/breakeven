@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-25",
   "mortgage": {
-    "rate30": 0.0715,
-    "rate15": 0.0655,
-    "asOf": "2026-12-17",
+    "rate30": 0.0721,
+    "rate15": 0.0659,
+    "asOf": "2026-12-24",
     "source": "Freddie Mac PMMS",
-    "jumboSpread": 0.0034
+    "jumboSpread": -0.0003
   },
   "inflation": {
     "rate": 0.0368,

@@ -308,5 +308,15 @@
     "rent": 2223,
     "appreciation1yr": 0.0077,
     "appreciation5yr": 0.0333
+  },
+  {
+    "date": "2026-12-25",
+    "mortgage30": 0.0721,
+    "mortgage15": 0.0659,
+    "inflation": 0.0368,
+    "homeValue": 360918,
+    "rent": 2223,
+    "appreciation1yr": 0.0077,
+    "appreciation5yr": 0.0333
   }
 ]
